@@ -1,10 +1,10 @@
-# 2026-011-02.cad.solidcraft.NEW
+# 2026-011-02.cad.scpf.catalog
 
 SolidCraft CAD model repository rebuilt on the accepted self-contained CAD
 model-project architecture.
 
 The repository is being migrated from
-`brainboxemb/2026-011-02.cad.solidcraft` in staged batches. The old repository
+`brainboxemb/2026-011-02.cad.solidcraft.OLD` in staged batches. The old repository
 remains the source for existing model geometry and open model-design issues
 until each model has been accepted here.
 
