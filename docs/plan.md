@@ -18,13 +18,11 @@ work without explicit owner direction.
 
 ## Current maintenance
 
-The catalog stabilization (#504) is complete. MAIN contains the accepted
-43 model variants and its full build and Pages publication passed.
-
-- #508: update the SCPF dependency repository name to
-  `brainboxemb/lib.py.cad.scpf`, retaining v0.27.0, and qualify and publish
-  the unchanged catalog through the normal integration policy.
-- #509: reconcile this maintenance guidance and external ownership.
+There is no standing active model development or migration track. Perform
+only explicitly assigned maintenance tasks, tracked in their GitHub issues
+and pull requests. Complete their qualification and publication through the
+existing integration policy; do not select further work from the historical
+backlog without owner direction.
 
 ## Deferred work
 
@@ -32,9 +30,6 @@ Existing open issues and PRs remain evidence or backlog, not active work.
 The EXP branch is a historical CBPF migration/qualification lane; preserve it
 and its generated evidence without integrating it into this SCPF baseline.
 The rolling TEST scope is historical review output, not stable evidence.
-
-The completed #310 experiment is no longer an active task. Its accepted
-outcome and the subsequent coupler changes remain in the issue/PR history.
 
 ## Mandatory integration rule
 

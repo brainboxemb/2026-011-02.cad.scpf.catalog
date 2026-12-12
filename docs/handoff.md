@@ -20,10 +20,12 @@ You are continuing work on brainboxemb/2026-011-02.cad.scpf.catalog.
 
 Repository role:
 
-- this repository owns the migrated SolidCraft CAD model catalog;
-- historical CAD source (`brainboxemb/2026-011-02.cad.solidcraft.OLD`) remains a geometry/design reference while unfinished
-  model work is being ported, but historical CI/site plumbing is not a source
-  for the migrated architecture;
+- this repository owns the maintained SCPF reference catalog for SolidCraft CAD models;
+- active model development is paused; resume only explicitly owner-directed
+  maintenance, not the historical migration backlog;
+- historical CAD source (`brainboxemb/2026-011-02.cad.solidcraft.OLD`) remains
+  a read-only geometry/design and provenance reference, not an active
+  integration target or a source for new CI/site plumbing;
 - generic CAD CI/build/Pages behavior is owned by
   brainboxemb/template.cad.model-project and must not be re-invented locally.
 
@@ -47,8 +49,8 @@ Start by:
 Durable working rules:
 
 - main is stable and owns the canonical repository plan/handoff state;
-- dev is the normal permanent development source branch and exp is the
-  permanent isolated-experiment source branch;
+- dev is the permanent maintenance integration branch; exp retains historical
+  experimental migration evidence and is not an active workstream;
 - normal short-lived source work integrates to dev or exp through the
   repository-local /merge policy; dev <-> exp uses explicit permanent-lane
   checkpoints, accepted experimental work returns through dev, and dev promotes
