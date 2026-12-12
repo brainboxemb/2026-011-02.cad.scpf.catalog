@@ -2,7 +2,7 @@
   "font": "",
   "font_fallbacks": [],
   "font_note": null,
-  "id": "d57q8dr7c7dkc",
+  "id": "cw3mtxqyqszxm",
   "language": "en",
   "line_group": "0.5",
   "name": "SamplePlate",
@@ -22,14 +22,14 @@
     {
       "documents": {
         "component": 1,
-        "source": "13cshmnc3vny0"
+        "source": "dreb99r9j571v"
       },
       "dpi": 300.0,
       "excluded": {
         "count": false,
         "print": false
       },
-      "id": "4sc0vw1rrthth",
+      "id": "8awb48pfha5yp",
       "images": [],
       "line_group": null,
       "name": "Sheet 1",
@@ -726,15 +726,7 @@
         {
           "balloons": [],
           "dimensions": [],
-          "id": "0hkh93cjp7pnj",
-          "kind": "base",
-          "label": "Iso front right",
-          "notes": []
-        },
-        {
-          "balloons": [],
-          "dimensions": [],
-          "id": "7jb22986c2vwa",
+          "id": "3wda8e8htv0qb",
           "kind": "base",
           "label": "Front",
           "notes": []
@@ -742,29 +734,37 @@
         {
           "balloons": [],
           "dimensions": [],
-          "id": "2w3s9mm5cp976",
+          "id": "26vxyxmdrct68",
+          "kind": "projected",
+          "label": "Right of Front",
+          "notes": [],
+          "parent": "3wda8e8htv0qb",
+          "side": "right"
+        },
+        {
+          "balloons": [],
+          "dimensions": [],
+          "id": "demdvvv6vyayh",
           "kind": "projected",
           "label": "Above Front",
           "notes": [],
-          "parent": "7jb22986c2vwa",
+          "parent": "3wda8e8htv0qb",
           "side": "above"
         },
         {
           "balloons": [],
           "dimensions": [],
-          "id": "73q249x8egjkf",
-          "kind": "projected",
-          "label": "Right of Front",
-          "notes": [],
-          "parent": "7jb22986c2vwa",
-          "side": "right"
+          "id": "fsn1hwr2dg0p2",
+          "kind": "base",
+          "label": "Iso front right",
+          "notes": []
         }
       ]
     }
   ],
   "sources": [
     {
-      "id": "13cshmnc3vny0"
+      "id": "dreb99r9j571v"
     }
   ],
   "symbols": [],
