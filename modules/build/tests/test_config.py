@@ -19,7 +19,7 @@ generated:
   build_branch: build
 dependencies:
   forge:
-    repository: brainboxemb/lib.py.solidcraft.forge
+    repository: brainboxemb/lib.py.cad.scpf
     version: v0.14.0
   solidcraft:
     image: ghcr.io/brainboxemb/cad-solidcraft:v0.3.5

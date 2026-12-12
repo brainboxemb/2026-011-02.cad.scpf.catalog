@@ -16,7 +16,7 @@ class ConfigTests(unittest.TestCase):
                 "branches: {stable: main, development: dev, experimental: exp}\n"
                 "dependencies:\n"
                 "  forge:\n"
-                "    repository: brainboxemb/lib.py.solidcraft.forge\n"
+                "    repository: brainboxemb/lib.py.cad.scpf\n"
                 "    version: v0.13.2\n"
                 "roots: {modules: modules, models: models, output: build}\n",
                 encoding="utf-8",
