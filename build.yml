@@ -1,6 +1,11 @@
 schema: 1
-branch: issue/509-maintenance-readme
+branch: issue/519-scpf-0303-runtime-0314
 
-modules: [pages]
-models: []
-tasks: [test]
+modules: all
+models: all
+tasks: [test, build]
+
+# Candidate qualification only; remove before release-pinned integration.
+qualification:
+  forge:
+    ref: 239761b74a3acd54390c8d8f82298080b8b01b0b
