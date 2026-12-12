@@ -2,7 +2,7 @@
   "font": "",
   "font_fallbacks": [],
   "font_note": null,
-  "id": "7vf0bmawfgdqh",
+  "id": "d2qs48t82xhq6",
   "language": "en",
   "line_group": "0.5",
   "name": "SamplePlate",
@@ -22,14 +22,14 @@
     {
       "documents": {
         "component": 1,
-        "source": "7c8n2bh1ehp1b"
+        "source": "8895atw7cqx6n"
       },
       "dpi": 300.0,
       "excluded": {
         "count": false,
         "print": false
       },
-      "id": "18rn3pt61hkj8",
+      "id": "714xfe12szmrw",
       "images": [],
       "line_group": null,
       "name": "Sheet 1",
@@ -726,15 +726,7 @@
         {
           "balloons": [],
           "dimensions": [],
-          "id": "3vvzr46nqnfgs",
-          "kind": "base",
-          "label": "Iso front right",
-          "notes": []
-        },
-        {
-          "balloons": [],
-          "dimensions": [],
-          "id": "8p9jmhsesc829",
+          "id": "0t7df07gyfynb",
           "kind": "base",
           "label": "Front",
           "notes": []
@@ -742,29 +734,37 @@
         {
           "balloons": [],
           "dimensions": [],
-          "id": "18y8y5r710tzn",
+          "id": "7e7342pmn70w6",
           "kind": "projected",
           "label": "Right of Front",
           "notes": [],
-          "parent": "8p9jmhsesc829",
+          "parent": "0t7df07gyfynb",
           "side": "right"
         },
         {
           "balloons": [],
           "dimensions": [],
-          "id": "2sazy28b8dtpz",
+          "id": "9x1gg8h3srqb2",
           "kind": "projected",
           "label": "Above Front",
           "notes": [],
-          "parent": "8p9jmhsesc829",
+          "parent": "0t7df07gyfynb",
           "side": "above"
+        },
+        {
+          "balloons": [],
+          "dimensions": [],
+          "id": "4hvcymkdcckrn",
+          "kind": "base",
+          "label": "Iso front right",
+          "notes": []
         }
       ]
     }
   ],
   "sources": [
     {
-      "id": "7c8n2bh1ehp1b"
+      "id": "8895atw7cqx6n"
     }
   ],
   "symbols": [],
