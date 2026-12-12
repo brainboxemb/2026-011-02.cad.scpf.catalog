@@ -250,7 +250,7 @@ older run for the same Git ref.
 ## External ownership
 
 Forge compiler/API behavior remains owned by
-`lib.py.solidcraft.forge`.
+`lib.py.cad.scpf`.
 
 Normal repository CI/build/merge/cleanup behavior is inherited from the
 accepted template architecture and remains local to this repository.

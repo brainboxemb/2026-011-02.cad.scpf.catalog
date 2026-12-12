@@ -16,14 +16,15 @@ The repository remains available as a maintained SCPF reference catalog.
 Do not start new models, feature changes, dependency upgrades or migration
 work without explicit owner direction.
 
-## Current stabilization
+## Current maintenance
 
-- #500/#502: repository rename and Pages identity; DEV integrated, website
-  republished with the new URL.
-- #504/#505: qualify and promote the already accepted DEV baseline to MAIN
-  through normal full CI and merge policy. Verify durable MAIN build and Pages
-  publication before closing the stabilization issue.
-- #506: record this maintenance status.
+The catalog stabilization (#504) is complete. MAIN contains the accepted
+43 model variants and its full build and Pages publication passed.
+
+- #508: update the SCPF dependency repository name to
+  `brainboxemb/lib.py.cad.scpf`, retaining v0.27.0, and qualify and publish
+  the unchanged catalog through the normal integration policy.
+- #509: reconcile this maintenance guidance and external ownership.
 
 ## Deferred work
 
