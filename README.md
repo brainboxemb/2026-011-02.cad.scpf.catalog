@@ -1,33 +1,37 @@
 # 2026-011-02.cad.scpf.catalog
 
-SolidCraft CAD model repository rebuilt on the accepted self-contained CAD
-model-project architecture.
+**Status: maintenance only.**
 
-The repository is being migrated from
-`brainboxemb/2026-011-02.cad.solidcraft.OLD` in staged batches. The old repository
-remains the source for existing model geometry and open model-design issues
-until each model has been accepted here.
+This repository is the maintained SCPF reference catalog for SolidCraft CAD
+models. It preserves the accepted model sources, generated CAD files and
+verification evidence. Active model development takes place in the
+[CBPF catalog](https://github.com/brainboxemb/2026-011-04.cad.cbpf.catalog).
+New SCPF models, feature changes and dependency upgrades require explicit
+owner direction.
 
-## Architecture
+- [Stable catalog](https://brainboxemb.github.io/2026-011-02.cad.scpf.catalog/)
+- [SCPF library](https://github.com/brainboxemb/lib.py.cad.scpf)
 
-- permanent source branches: `dev` and `main`;
-- generated technical output: `build`;
-- generated site: `gh-pages`;
-- Forge and SolidCraft are pinned in root `ci.yml`;
-- every model owns its own `ci.yml`, `model.yml` and source;
-- directory group priority controls build ordering only;
-- Pages is rebuilt separately after successful permanent build publication.
+## Repository architecture
 
-The template `simple-box` remains as an explicit example while real CAD models
-are migrated.
+- `main` is the stable SCPF reference catalog.
+- `dev` is available for explicitly selected maintenance.
+- `exp` preserves historical CBPF migration and qualification work; it is not
+  an active SCPF development lane.
+- `build` contains generated CAD evidence for the permanent source scopes
+  and one rolling historical review scope, `test`.
+- `gh-pages` contains the published website, rebuilt separately after
+  successful permanent build publication.
+- Root `ci.yml` owns the SCPF and SolidCraft dependency pins; each model
+  owns its own `ci.yml`, `model.yml` and source.
 
-## Migration
+## Historical source
 
-Migration is tracked by #1 and expands only after each stage is green:
+The original CAD repository
+`brainboxemb/2026-011-02.cad.solidcraft.OLD` remains a read-only geometry
+and provenance reference. The staged migration and its acceptance evidence
+remain available in issue #1 and the repository history. They are not an
+active development plan.
 
-1. one real model;
-2. five real models;
-3. ten real models;
-4. remaining catalog.
-
-The first real acceptance root is `models/basic/plate`.
+See [the canonical maintenance plan](docs/plan.md) for current work and
+[agent guidance](AGENTS.md) for integration rules.
