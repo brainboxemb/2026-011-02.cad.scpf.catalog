@@ -1,12 +1,6 @@
 schema: 1
-branch: issue/329-native-coupler-patterns
+branch: issue/500-repository-rename
 
-modules: []
-models:
-  - hub75-frame-coupler
-tasks:
-  - test
-  - build
-
-output:
-  scope: test
+modules: [pages]
+models: []
+tasks: [test]
