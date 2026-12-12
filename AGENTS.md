@@ -2,7 +2,10 @@
 
 ## Purpose
 
-This repository owns the migrated SolidCraft CAD model catalog.
+This repository owns the maintained SCPF reference catalog for SolidCraft CAD models.
+Active model development is paused. Only explicitly owner-directed maintenance
+is in scope; do not resume historical migration or experimental work from an
+open issue without a new owner decision. Read the canonical plan on `main`.
 
 It uses the accepted architecture from
 `brainboxemb/template.cad.model-project`. Do not reintroduce CI, build or Pages
@@ -87,13 +90,13 @@ The generated `gh-pages` branch is also not a source branch. Pages are built fro
 `exp + build/exp`, and the current rolling `test` source/build evidence,
 assembled as one tree, and published there after successful build publication.
 
-## Migration discipline
+## Historical migration discipline
 
 The historical repository
-`brainboxemb/2026-011-02.cad.solidcraft.OLD` is the source for model geometry and
-open design work while migration is incomplete.
+`brainboxemb/2026-011-02.cad.solidcraft.OLD` is the read-only geometry and design provenance reference. The staged migration
+below records the previous acceptance method, not an instruction to resume it.
 
-Migration widens only through the staged sequence recorded in #1:
+The historical staged sequence is recorded in #1:
 
 1. one real model;
 2. five real models;
