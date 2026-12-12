@@ -75,9 +75,9 @@ approximations.
 This model uses only released generic Forge capabilities and carries no
 product-specific Forge workaround.
 
-- [Forge #567](https://github.com/brainboxemb/lib.py.solidcraft.forge/issues/567)
+- [Forge #567](https://github.com/brainboxemb/lib.py.cad.scpf/issues/567)
   — connected mixed line/arc closed Sketch profiles — **closed**.
-- [Forge #568](https://github.com/brainboxemb/lib.py.solidcraft.forge/issues/568)
+- [Forge #568](https://github.com/brainboxemb/lib.py.cad.scpf/issues/568)
   — native sheet flange coverage — **closed**.
 - Forge #843 — native profile-driven `Sketch.revolve()` — **released in
   Forge v0.16.0**.

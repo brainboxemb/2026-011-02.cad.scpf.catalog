@@ -12,7 +12,7 @@ class ItemTests(unittest.TestCase):
             stable_branch="main",
             development_branch="dev",
             forge=ForgeDependency(
-                "brainboxemb/lib.py.solidcraft.forge",
+                "brainboxemb/lib.py.cad.scpf",
                 "v0.14.0",
             ),
             modules_root=Path("modules"),

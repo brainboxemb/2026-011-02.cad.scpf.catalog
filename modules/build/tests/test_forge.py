@@ -17,7 +17,7 @@ class ForgeBuildTests(unittest.TestCase):
         version = "v0.15.0"
         self.assertIn(
             "@v0.15.0#subdirectory=cadlib",
-            install_url("brainboxemb/lib.py.solidcraft.forge", version),
+            install_url("brainboxemb/lib.py.cad.scpf", version),
         )
 
     @patch("cad_model_build.forge.subprocess.run")
@@ -39,7 +39,7 @@ class ForgeBuildTests(unittest.TestCase):
             run.side_effect = fake_run
             wheel = build_wheel(
                 ForgePin(
-                    "brainboxemb/lib.py.solidcraft.forge",
+                    "brainboxemb/lib.py.cad.scpf",
                     "v0.15.0",
                 ),
                 wheel_dir,
