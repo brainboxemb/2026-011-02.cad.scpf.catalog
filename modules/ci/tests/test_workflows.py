@@ -9,6 +9,7 @@ class WorkflowBoundaryTests(unittest.TestCase):
         self.assertIn("python -m cad_model_ci", text)
         self.assertNotIn("pip install -e modules/ci", text)
         self.assertNotIn("simple-box", text)
+        self.assertNotIn("lib.py.cad.scpf", text)
         self.assertNotIn("lib.py.solidcraft.forge", text)
         self.assertNotIn("python -m scpf", text)
 

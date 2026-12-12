@@ -1,6 +1,6 @@
 schema: 1
-branch: issue/500-repository-rename
+branch: issue/508-scpf-repository-identity
 
-modules: [pages]
-models: []
-tasks: [test]
+modules: all
+models: all
+tasks: [test, build]
