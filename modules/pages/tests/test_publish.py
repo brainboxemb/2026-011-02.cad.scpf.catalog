@@ -43,7 +43,8 @@ class PagesPublishTests(unittest.TestCase):
                 directory.mkdir(parents=True, exist_ok=True)
                 (directory / "index.html").write_text(
                     f'<a href="{old}">SCPF</a><a href={old}>SCPF</a>'
-                    f'<a href=\'{old}\'>SCPF</a><code>{old}</code>',
+                    f'<a href=\'{old}\'>SCPF</a><code>{old}</code>'
+                    f'<a href={old}guide/>Guide</a><span data-href="{old}">Data</span>',
                     encoding="utf-8",
                 )
                 (directory / "evidence.json").write_text(old, encoding="utf-8")
@@ -51,7 +52,7 @@ class PagesPublishTests(unittest.TestCase):
             for scope in ("exp", "test"):
                 html = (target / scope / "index.html").read_text(encoding="utf-8")
                 self.assertEqual(html.count(new), 3)
-                self.assertEqual(html.count(old), 1)
+                self.assertEqual(html.count(old), 3)
                 self.assertEqual(
                     (target / scope / "evidence.json").read_text(encoding="utf-8"), old
                 )

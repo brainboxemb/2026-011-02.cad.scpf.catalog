@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import tempfile
@@ -112,12 +113,11 @@ def _refresh_historical_navigation(site: Path) -> None:
         if not page.is_file():
             continue
         html = page.read_text(encoding="utf-8")
-        updated = html
-        # Hugo may emit quoted or minified unquoted attributes.
-        for quote in ('"', "'", ""):
-            updated = updated.replace(
-                f"href={quote}{old}{quote}", f"href={quote}{current}{quote}"
-            )
+        # Match only complete href attributes, including Hugo's unquoted form.
+        pattern = r"(?<![\w-])href=(?P<quote>[\"']?)" + re.escape(old) + r"(?P=quote)(?=[\s>])"
+        updated = re.sub(
+            pattern, lambda match: f"href={match['quote']}{current}{match['quote']}", html
+        )
         if updated != html:
             page.write_text(updated, encoding="utf-8")
 
