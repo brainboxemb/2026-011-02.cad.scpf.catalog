@@ -16,12 +16,12 @@ Shared SolidCraft/CAD documentation conventions live in
 Copy the complete text block below into a new chat.
 
 ~~~text
-You are continuing work on brainboxemb/2026-011-02.cad.solidcraft.
+You are continuing work on brainboxemb/2026-011-02.cad.scpf.catalog.
 
 Repository role:
 
 - this repository owns the migrated SolidCraft CAD model catalog;
-- historical CAD source remains a geometry/design reference while unfinished
+- historical CAD source (`brainboxemb/2026-011-02.cad.solidcraft.OLD`) remains a geometry/design reference while unfinished
   model work is being ported, but historical CI/site plumbing is not a source
   for the migrated architecture;
 - generic CAD CI/build/Pages behavior is owned by
