@@ -219,7 +219,7 @@ class SiteContractTests(unittest.TestCase):
         self.assertIn("github.repository_owner", workflow)
         self.assertIn("github.event.repository.name", workflow)
         self.assertIn('--source-repository "${{ github.repository }}"', workflow)
-        self.assertNotIn("2026-011-02.cad.solidcraft.NEW", workflow)
+        self.assertNotIn("2026-011-02.cad.solidcraft", workflow)
         self.assertNotIn("simple-box", workflow)
         self.assertNotIn("simple-mft", workflow)
         self.assertIn("fetch-depth: 0", workflow)
@@ -264,10 +264,11 @@ class SiteContractTests(unittest.TestCase):
             encoding="utf-8"
         )
         self.assertIn(
-            "brainboxemb/2026-011-02.cad.solidcraft",
+            "brainboxemb/2026-011-02.cad.scpf.catalog",
             config,
         )
-        self.assertNotIn("2026-011-02.cad.solidcraft.NEW", config)
+        self.assertIn("https://brainboxemb.github.io/2026-011-02.cad.scpf.catalog/", config)
+        self.assertNotIn("2026-011-02.cad.solidcraft", config)
 
     def test_catalog_card_images_are_lazy_and_async_decoded(self):
         card = (SITE / "layouts/partials/cad/model-card.html").read_text(

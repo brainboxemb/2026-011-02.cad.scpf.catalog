@@ -1,11 +1,6 @@
 schema: 1
-branch: chore/299-forge-027
+branch: issue/500-repository-rename
 
-modules: all
-models: all
-tasks:
-  - test
-  - build
-
-output:
-  scope: test
+modules: [pages]
+models: []
+tasks: [test]
