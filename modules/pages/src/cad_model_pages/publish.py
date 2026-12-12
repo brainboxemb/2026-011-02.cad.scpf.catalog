@@ -103,6 +103,25 @@ def _prepare_worktree(repo: Path, branch: str, target: Path) -> bool:
     return exists
 
 
+def _refresh_historical_navigation(site: Path) -> None:
+    """Keep live navigation valid without changing historical source or CAD evidence."""
+    old = "https://brainboxemb.github.io/lib.py.solidcraft.forge/"
+    current = "https://brainboxemb.github.io/lib.py.cad.scpf/"
+    for scope in ("exp", "test"):
+        page = site / scope / "index.html"
+        if not page.is_file():
+            continue
+        html = page.read_text(encoding="utf-8")
+        updated = html
+        # Hugo may emit quoted or minified unquoted attributes.
+        for quote in ('"', "'", ""):
+            updated = updated.replace(
+                f"href={quote}{old}{quote}", f"href={quote}{current}{quote}"
+            )
+        if updated != html:
+            page.write_text(updated, encoding="utf-8")
+
+
 def _replace_site(source: Path, target: Path) -> None:
     if not source.is_dir():
         raise PagesPublishError(f"generated site does not exist: {source}")
@@ -122,6 +141,7 @@ def _replace_site(source: Path, target: Path) -> None:
         else:
             shutil.copy2(child, destination)
 
+    _refresh_historical_navigation(target)
     (target / ".nojekyll").write_text("", encoding="utf-8")
 
 
