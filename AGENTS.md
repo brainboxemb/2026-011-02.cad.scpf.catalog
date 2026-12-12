@@ -90,7 +90,7 @@ assembled as one tree, and published there after successful build publication.
 ## Migration discipline
 
 The historical repository
-`brainboxemb/2026-011-02.cad.solidcraft` is the source for model geometry and
+`brainboxemb/2026-011-02.cad.solidcraft.OLD` is the source for model geometry and
 open design work while migration is incomplete.
 
 Migration widens only through the staged sequence recorded in #1:
