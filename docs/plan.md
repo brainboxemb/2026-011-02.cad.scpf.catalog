@@ -9,15 +9,31 @@ Governance-only changes to `AGENTS.md`, `docs/plan.md` and
 and return directly to `main` through repository-local `/merge`. Do not
 create a `main -> dev` sync merely to copy plan/handoff metadata.
 
-## Now
+## Status — maintenance only
 
-### #310 — test fewer Middle seam-guide slices
+Owner decision, 2026-12-12: active SCPF catalog development is paused.
+The repository remains available as a maintained SCPF reference catalog.
+Do not start new models, feature changes, dependency upgrades or migration
+work without explicit owner direction.
 
-Run one bounded Middle-only A/B experiment: keep the retained seam-guide
-foot/tip sections but reduce its approximation from 16 to 8 slices. Measure
-whether STL/history cost falls materially and reject the candidate if geometry
-becomes insufficiently source-faithful. Keep Edge and the shared helper default
-unchanged.
+## Current stabilization
+
+- #500/#502: repository rename and Pages identity; DEV integrated, website
+  republished with the new URL.
+- #504/#505: qualify and promote the already accepted DEV baseline to MAIN
+  through normal full CI and merge policy. Verify durable MAIN build and Pages
+  publication before closing the stabilization issue.
+- #506: record this maintenance status.
+
+## Deferred work
+
+Existing open issues and PRs remain evidence or backlog, not active work.
+The EXP branch is a historical CBPF migration/qualification lane; preserve it
+and its generated evidence without integrating it into this SCPF baseline.
+The rolling TEST scope is historical review output, not stable evidence.
+
+The completed #310 experiment is no longer an active task. Its accepted
+outcome and the subsequent coupler changes remain in the issue/PR history.
 
 ## Mandatory integration rule
 
