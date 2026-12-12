@@ -1,6 +1,6 @@
 schema: 1
-branch: issue/508-scpf-repository-identity
+branch: issue/513-historical-pages-navigation
 
-modules: all
-models: all
-tasks: [test, build]
+modules: [pages]
+models: []
+tasks: [test]
