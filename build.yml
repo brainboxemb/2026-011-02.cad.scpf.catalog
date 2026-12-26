@@ -1,6 +1,8 @@
 schema: 1
-branch: issue/509-maintenance-readme
-
-modules: [pages]
-models: []
-tasks: [test]
+branch: issue/521-solidcraft-073-qualification
+modules: all
+models: all
+tasks: [test, build]
+qualification:
+  forge:
+    ref: 727c7ccdbb75a95f8c0c0b6b63cffacbef3c059f
