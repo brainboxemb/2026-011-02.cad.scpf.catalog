@@ -1,5 +1,5 @@
 schema: 1
-branch: issue/523-corner-bracket-revolve
+branch: issue/525-mounting-rail-fixed-point
 modules: []
-models: [corner-bracket, hub75-display2, hub75-wood-frame]
+models: [mounting-rail-m8, simple-mft-assembly]
 tasks: [test, build]
