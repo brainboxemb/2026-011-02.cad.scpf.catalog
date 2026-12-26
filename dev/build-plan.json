@@ -1726,7 +1726,7 @@
     {
       "artifact_options": {},
       "artifacts": [],
-      "built_source_sha": "ebabf95a2f0b670e11edd88452797c1aa58a0eb0",
+      "built_source_sha": "6ba79135b3b0345517bac19ee387472092c6f0f2",
       "commands": "models/mft-rail-corner-assembly/solidcraft.json",
       "dependencies": [
         "mounting-rail-m8",
@@ -1796,7 +1796,7 @@
       "artifacts": [
         "stl"
       ],
-      "built_source_sha": "ebabf95a2f0b670e11edd88452797c1aa58a0eb0",
+      "built_source_sha": "6ba79135b3b0345517bac19ee387472092c6f0f2",
       "commands": "models/mft-rail-corner-bracket/solidcraft.json",
       "dependencies": [
         "mounting-rail-m8"
@@ -1913,7 +1913,7 @@
     {
       "artifact_options": {},
       "artifacts": [],
-      "built_source_sha": "ebabf95a2f0b670e11edd88452797c1aa58a0eb0",
+      "built_source_sha": "6ba79135b3b0345517bac19ee387472092c6f0f2",
       "commands": "models/mounting-rail-m8/solidcraft.json",
       "dependencies": [],
       "drawings": [],
@@ -2222,7 +2222,7 @@
     {
       "artifact_options": {},
       "artifacts": [],
-      "built_source_sha": "ebabf95a2f0b670e11edd88452797c1aa58a0eb0",
+      "built_source_sha": "6ba79135b3b0345517bac19ee387472092c6f0f2",
       "commands": "models/simple-mft-assembly/solidcraft.json",
       "dependencies": [
         "simple-mft",
@@ -2384,5 +2384,5 @@
     "version": "0.50.0"
   },
   "source_ref": "dev",
-  "source_sha": "f048a95dcf14c44e616d901ce871f0d6baf6b850"
+  "source_sha": "6ba79135b3b0345517bac19ee387472092c6f0f2"
 }
