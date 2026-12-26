@@ -1,6 +1,5 @@
 schema: 1
-branch: issue/509-maintenance-readme
-
-modules: [pages]
-models: []
-tasks: [test]
+branch: issue/521-runtime-0315-adoption
+modules: all
+models: all
+tasks: [test, build]
