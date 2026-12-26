@@ -3,6 +3,3 @@ branch: issue/521-runtime-0315-adoption
 modules: all
 models: all
 tasks: [test, build]
-qualification:
-  forge:
-    ref: a684310c026327663f3ccf9492376d0dbd56c9dc
