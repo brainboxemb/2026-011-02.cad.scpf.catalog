@@ -1,7 +1,7 @@
 schema: 1
 branch: issue/521-solidcraft-073-qualification
-modules: []
-models: [corner-bracket, hub75-display2, hub75-wood-frame]
+modules: all
+models: all
 tasks: [test, build]
 qualification:
   forge:
