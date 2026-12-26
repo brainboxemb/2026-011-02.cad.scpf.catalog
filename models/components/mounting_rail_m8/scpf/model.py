@@ -209,7 +209,11 @@ class MountingRailM8:
         # Fold the lips first while all four bend lines are still available in
         # the original flat plane. Then fold both side walls upward. Keeping
         # the centre/back panel fixed gives the standalone rail a +Z opening.
-        fixed = (0.0, length_value / 2, back_inner_z)
+        # The rail midpoint can fall inside a repeated perforation (e.g.
+        # Y=259.5 on the 519 mm left rail). Use the solid lead-in before
+        # the first round opening instead, on the same fixed back panel.
+        fixed_y = (end_offset - self.ROUND_DIAMETER / 2) / 2
+        fixed = (0.0, fixed_y, back_inner_z)
         line_y = (0.0, length_value)
 
         rail = rail.fold(
