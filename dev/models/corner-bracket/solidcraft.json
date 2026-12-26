@@ -75,24 +75,8 @@
     {
       "command": "parameters.add",
       "params": {
-        "name": "head_diameter",
-        "expression": "10",
-        "unit": "mm"
-      }
-    },
-    {
-      "command": "parameters.add",
-      "params": {
-        "name": "head_clearance",
-        "expression": "0.4",
-        "unit": "mm"
-      }
-    },
-    {
-      "command": "parameters.add",
-      "params": {
-        "name": "head_recess",
-        "expression": "1",
+        "name": "bolt_y_offset",
+        "expression": "0",
         "unit": "mm"
       }
     },
@@ -115,8 +99,32 @@
     {
       "command": "parameters.add",
       "params": {
-        "name": "bolt_y_offset",
-        "expression": "0",
+        "name": "head_diameter",
+        "expression": "10",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "head_clearance",
+        "expression": "0.4",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "bolt_hole_edge_relief",
+        "expression": "0.2",
+        "unit": "mm"
+      }
+    },
+    {
+      "command": "parameters.add",
+      "params": {
+        "name": "head_recess",
+        "expression": "1",
         "unit": "mm"
       }
     },
@@ -133,14 +141,6 @@
       "params": {
         "name": "bolt_clearance",
         "expression": "0.4",
-        "unit": "mm"
-      }
-    },
-    {
-      "command": "parameters.add",
-      "params": {
-        "name": "bolt_hole_edge_relief",
-        "expression": "0.2",
         "unit": "mm"
       }
     },
@@ -601,334 +601,382 @@
       }
     },
     {
-      "command": "solid.hole",
+      "command": "sketch.create",
       "params": {
-        "position": [
-          "plywood_thickness + (bolt_offset)",
-          "bolt_y_offset",
-          "arm_height"
+        "name": "Horizontal bolt seat 1",
+        "plane": "XZ",
+        "offset": "bolt_y_offset"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "plywood_thickness + (bolt_offset) + 0 mm",
+            "-(arm_height - 0 mm)"
+          ],
+          [
+            "(plywood_thickness + (bolt_offset)) + (((head_diameter + (head_clearance)) / 2) + (bolt_hole_edge_relief))",
+            "-(arm_height - 0 mm)"
+          ],
+          [
+            "(plywood_thickness + (bolt_offset)) + (((head_diameter + (head_clearance)) / 2) + (bolt_hole_edge_relief))",
+            "-(arm_height - (bolt_hole_edge_relief))"
+          ],
+          [
+            "(plywood_thickness + (bolt_offset)) + ((head_diameter + (head_clearance)) / 2)",
+            "-(arm_height - (bolt_hole_edge_relief))"
+          ],
+          [
+            "(plywood_thickness + (bolt_offset)) + ((head_diameter + (head_clearance)) / 2)",
+            "-(arm_height - (head_recess))"
+          ],
+          [
+            "(plywood_thickness + (bolt_offset)) + ((bolt_diameter + (bolt_clearance)) / 2)",
+            "-(arm_height - ((head_recess + ((head_diameter + (head_clearance)) / 2)) - ((bolt_diameter + (bolt_clearance)) / 2)))"
+          ],
+          [
+            "(plywood_thickness + (bolt_offset)) + ((bolt_diameter + (bolt_clearance)) / 2)",
+            "-(arm_height - (arm_height - (bolt_hole_edge_relief)))"
+          ],
+          [
+            "(plywood_thickness + (bolt_offset)) + (((bolt_diameter + (bolt_clearance)) / 2) + (bolt_hole_edge_relief))",
+            "-(arm_height - (arm_height - (bolt_hole_edge_relief)))"
+          ],
+          [
+            "(plywood_thickness + (bolt_offset)) + (((bolt_diameter + (bolt_clearance)) / 2) + (bolt_hole_edge_relief))",
+            "-(arm_height - (arm_height))"
+          ],
+          [
+            "plywood_thickness + (bolt_offset) + 0 mm",
+            "-(arm_height - (arm_height))"
+          ]
         ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": "head_diameter + (head_clearance)",
-        "depth": "head_recess",
-        "direction": [
-          0.0,
-          0.0,
-          -1.0
+        "closed": true,
+        "ids": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j"
         ]
       }
     },
     {
-      "command": "solid.hole",
-      "params": {
-        "position": [
-          "plywood_thickness + (bolt_offset)",
-          "bolt_y_offset",
-          "arm_height - (head_recess)"
-        ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": "bolt_diameter + (bolt_clearance)",
-        "depth": "arm_height - (head_recess)",
-        "direction": [
-          0.0,
-          0.0,
-          -1.0
-        ],
-        "type": "countersink",
-        "cs_diameter": "head_diameter + (head_clearance)",
-        "cs_angle": 90
-      }
+      "command": "sketch.finish",
+      "params": {}
     },
     {
-      "command": "solid.hole",
+      "command": "solid.revolve",
       "params": {
-        "position": [
-          "plywood_thickness + (bolt_offset)",
-          "bolt_y_offset",
-          "arm_height"
-        ],
+        "sketch": "Horizontal bolt seat 1",
+        "axis": {
+          "origin": [
+            "plywood_thickness + (bolt_offset)",
+            "bolt_y_offset",
+            "arm_height"
+          ],
+          "dir": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "angle": 360,
+        "operation": "cut",
         "targets": [
           "CornerBracket"
-        ],
-        "diameter": "(head_diameter + (head_clearance)) + (bolt_hole_edge_relief * 2)",
-        "depth": "bolt_hole_edge_relief",
-        "direction": [
-          0.0,
-          0.0,
-          -1.0
         ]
       }
     },
     {
-      "command": "solid.hole",
+      "command": "sketch.create",
       "params": {
-        "position": [
-          "plywood_thickness + (bolt_offset)",
-          "bolt_y_offset",
-          0
+        "name": "Horizontal bolt seat 2",
+        "plane": "XZ",
+        "offset": "bolt_y_offset"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "(plywood_thickness + (bolt_offset)) + (bolt_spacing) + 0 mm",
+            "-(arm_height - 0 mm)"
+          ],
+          [
+            "((plywood_thickness + (bolt_offset)) + (bolt_spacing)) + (((head_diameter + (head_clearance)) / 2) + (bolt_hole_edge_relief))",
+            "-(arm_height - 0 mm)"
+          ],
+          [
+            "((plywood_thickness + (bolt_offset)) + (bolt_spacing)) + (((head_diameter + (head_clearance)) / 2) + (bolt_hole_edge_relief))",
+            "-(arm_height - (bolt_hole_edge_relief))"
+          ],
+          [
+            "((plywood_thickness + (bolt_offset)) + (bolt_spacing)) + ((head_diameter + (head_clearance)) / 2)",
+            "-(arm_height - (bolt_hole_edge_relief))"
+          ],
+          [
+            "((plywood_thickness + (bolt_offset)) + (bolt_spacing)) + ((head_diameter + (head_clearance)) / 2)",
+            "-(arm_height - (head_recess))"
+          ],
+          [
+            "((plywood_thickness + (bolt_offset)) + (bolt_spacing)) + ((bolt_diameter + (bolt_clearance)) / 2)",
+            "-(arm_height - ((head_recess + ((head_diameter + (head_clearance)) / 2)) - ((bolt_diameter + (bolt_clearance)) / 2)))"
+          ],
+          [
+            "((plywood_thickness + (bolt_offset)) + (bolt_spacing)) + ((bolt_diameter + (bolt_clearance)) / 2)",
+            "-(arm_height - (arm_height - (bolt_hole_edge_relief)))"
+          ],
+          [
+            "((plywood_thickness + (bolt_offset)) + (bolt_spacing)) + (((bolt_diameter + (bolt_clearance)) / 2) + (bolt_hole_edge_relief))",
+            "-(arm_height - (arm_height - (bolt_hole_edge_relief)))"
+          ],
+          [
+            "((plywood_thickness + (bolt_offset)) + (bolt_spacing)) + (((bolt_diameter + (bolt_clearance)) / 2) + (bolt_hole_edge_relief))",
+            "-(arm_height - (arm_height))"
+          ],
+          [
+            "(plywood_thickness + (bolt_offset)) + (bolt_spacing) + 0 mm",
+            "-(arm_height - (arm_height))"
+          ]
         ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": "(bolt_diameter + (bolt_clearance)) + (bolt_hole_edge_relief * 2)",
-        "depth": "bolt_hole_edge_relief",
-        "direction": [
-          0.0,
-          0.0,
-          1.0
+        "closed": true,
+        "ids": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j"
         ]
       }
     },
     {
-      "command": "solid.hole",
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.revolve",
       "params": {
-        "position": [
-          "(plywood_thickness + (bolt_offset)) + (bolt_spacing)",
-          "bolt_y_offset",
-          "arm_height"
-        ],
+        "sketch": "Horizontal bolt seat 2",
+        "axis": {
+          "origin": [
+            "(plywood_thickness + (bolt_offset)) + (bolt_spacing)",
+            "bolt_y_offset",
+            "arm_height"
+          ],
+          "dir": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "angle": 360,
+        "operation": "cut",
         "targets": [
           "CornerBracket"
-        ],
-        "diameter": "head_diameter + (head_clearance)",
-        "depth": "head_recess",
-        "direction": [
-          0.0,
-          0.0,
-          -1.0
         ]
       }
     },
     {
-      "command": "solid.hole",
+      "command": "sketch.create",
       "params": {
-        "position": [
-          "(plywood_thickness + (bolt_offset)) + (bolt_spacing)",
-          "bolt_y_offset",
-          "arm_height - (head_recess)"
-        ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": "bolt_diameter + (bolt_clearance)",
-        "depth": "arm_height - (head_recess)",
-        "direction": [
-          0.0,
-          0.0,
-          -1.0
-        ],
-        "type": "countersink",
-        "cs_diameter": "head_diameter + (head_clearance)",
-        "cs_angle": 90
+        "name": "Vertical bolt seat 1",
+        "plane": "XZ",
+        "offset": "bolt_y_offset"
       }
     },
     {
-      "command": "solid.hole",
+      "command": "sketch.line",
       "params": {
-        "position": [
-          "(plywood_thickness + (bolt_offset)) + (bolt_spacing)",
-          "bolt_y_offset",
-          "arm_height"
+        "points": [
+          [
+            "-(arm_height) + 0 mm",
+            "-(-(plywood_thickness + (bolt_offset)) + 0 mm)"
+          ],
+          [
+            "-(arm_height) + 0 mm",
+            "-((-(plywood_thickness + (bolt_offset))) + (((head_diameter + (head_clearance)) / 2) + (bolt_hole_edge_relief)))"
+          ],
+          [
+            "(-(arm_height)) + (bolt_hole_edge_relief)",
+            "-((-(plywood_thickness + (bolt_offset))) + (((head_diameter + (head_clearance)) / 2) + (bolt_hole_edge_relief)))"
+          ],
+          [
+            "(-(arm_height)) + (bolt_hole_edge_relief)",
+            "-((-(plywood_thickness + (bolt_offset))) + ((head_diameter + (head_clearance)) / 2))"
+          ],
+          [
+            "(-(arm_height)) + (head_recess)",
+            "-((-(plywood_thickness + (bolt_offset))) + ((head_diameter + (head_clearance)) / 2))"
+          ],
+          [
+            "(-(arm_height)) + ((head_recess + ((head_diameter + (head_clearance)) / 2)) - ((bolt_diameter + (bolt_clearance)) / 2))",
+            "-((-(plywood_thickness + (bolt_offset))) + ((bolt_diameter + (bolt_clearance)) / 2))"
+          ],
+          [
+            "(-(arm_height)) + (arm_height - (bolt_hole_edge_relief))",
+            "-((-(plywood_thickness + (bolt_offset))) + ((bolt_diameter + (bolt_clearance)) / 2))"
+          ],
+          [
+            "(-(arm_height)) + (arm_height - (bolt_hole_edge_relief))",
+            "-((-(plywood_thickness + (bolt_offset))) + (((bolt_diameter + (bolt_clearance)) / 2) + (bolt_hole_edge_relief)))"
+          ],
+          [
+            "(-(arm_height)) + (arm_height)",
+            "-((-(plywood_thickness + (bolt_offset))) + (((bolt_diameter + (bolt_clearance)) / 2) + (bolt_hole_edge_relief)))"
+          ],
+          [
+            "(-(arm_height)) + (arm_height)",
+            "-(-(plywood_thickness + (bolt_offset)) + 0 mm)"
+          ]
         ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": "(head_diameter + (head_clearance)) + (bolt_hole_edge_relief * 2)",
-        "depth": "bolt_hole_edge_relief",
-        "direction": [
-          0.0,
-          0.0,
-          -1.0
+        "closed": true,
+        "ids": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j"
         ]
       }
     },
     {
-      "command": "solid.hole",
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.revolve",
       "params": {
-        "position": [
-          "(plywood_thickness + (bolt_offset)) + (bolt_spacing)",
-          "bolt_y_offset",
-          0
-        ],
+        "sketch": "Vertical bolt seat 1",
+        "axis": {
+          "origin": [
+            "-(arm_height)",
+            "bolt_y_offset",
+            "-(plywood_thickness + (bolt_offset))"
+          ],
+          "dir": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "angle": 360,
+        "operation": "cut",
         "targets": [
           "CornerBracket"
-        ],
-        "diameter": "(bolt_diameter + (bolt_clearance)) + (bolt_hole_edge_relief * 2)",
-        "depth": "bolt_hole_edge_relief",
-        "direction": [
-          0.0,
-          0.0,
-          1.0
         ]
       }
     },
     {
-      "command": "solid.hole",
+      "command": "sketch.create",
       "params": {
-        "position": [
-          "-(arm_height)",
-          "bolt_y_offset",
-          "-(plywood_thickness + (bolt_offset))"
+        "name": "Vertical bolt seat 2",
+        "plane": "XZ",
+        "offset": "bolt_y_offset"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            "-(arm_height) + 0 mm",
+            "-(-((plywood_thickness + (bolt_offset)) + (bolt_spacing)) + 0 mm)"
+          ],
+          [
+            "-(arm_height) + 0 mm",
+            "-((-((plywood_thickness + (bolt_offset)) + (bolt_spacing))) + (((head_diameter + (head_clearance)) / 2) + (bolt_hole_edge_relief)))"
+          ],
+          [
+            "(-(arm_height)) + (bolt_hole_edge_relief)",
+            "-((-((plywood_thickness + (bolt_offset)) + (bolt_spacing))) + (((head_diameter + (head_clearance)) / 2) + (bolt_hole_edge_relief)))"
+          ],
+          [
+            "(-(arm_height)) + (bolt_hole_edge_relief)",
+            "-((-((plywood_thickness + (bolt_offset)) + (bolt_spacing))) + ((head_diameter + (head_clearance)) / 2))"
+          ],
+          [
+            "(-(arm_height)) + (head_recess)",
+            "-((-((plywood_thickness + (bolt_offset)) + (bolt_spacing))) + ((head_diameter + (head_clearance)) / 2))"
+          ],
+          [
+            "(-(arm_height)) + ((head_recess + ((head_diameter + (head_clearance)) / 2)) - ((bolt_diameter + (bolt_clearance)) / 2))",
+            "-((-((plywood_thickness + (bolt_offset)) + (bolt_spacing))) + ((bolt_diameter + (bolt_clearance)) / 2))"
+          ],
+          [
+            "(-(arm_height)) + (arm_height - (bolt_hole_edge_relief))",
+            "-((-((plywood_thickness + (bolt_offset)) + (bolt_spacing))) + ((bolt_diameter + (bolt_clearance)) / 2))"
+          ],
+          [
+            "(-(arm_height)) + (arm_height - (bolt_hole_edge_relief))",
+            "-((-((plywood_thickness + (bolt_offset)) + (bolt_spacing))) + (((bolt_diameter + (bolt_clearance)) / 2) + (bolt_hole_edge_relief)))"
+          ],
+          [
+            "(-(arm_height)) + (arm_height)",
+            "-((-((plywood_thickness + (bolt_offset)) + (bolt_spacing))) + (((bolt_diameter + (bolt_clearance)) / 2) + (bolt_hole_edge_relief)))"
+          ],
+          [
+            "(-(arm_height)) + (arm_height)",
+            "-(-((plywood_thickness + (bolt_offset)) + (bolt_spacing)) + 0 mm)"
+          ]
         ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": "head_diameter + (head_clearance)",
-        "depth": "head_recess",
-        "direction": [
-          1.0,
-          0.0,
-          0.0
+        "closed": true,
+        "ids": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j"
         ]
       }
     },
     {
-      "command": "solid.hole",
-      "params": {
-        "position": [
-          "(-(arm_height)) + (head_recess)",
-          "bolt_y_offset",
-          "-(plywood_thickness + (bolt_offset))"
-        ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": "bolt_diameter + (bolt_clearance)",
-        "depth": "arm_height - (head_recess)",
-        "direction": [
-          1.0,
-          0.0,
-          0.0
-        ],
-        "type": "countersink",
-        "cs_diameter": "head_diameter + (head_clearance)",
-        "cs_angle": 90
-      }
+      "command": "sketch.finish",
+      "params": {}
     },
     {
-      "command": "solid.hole",
+      "command": "solid.revolve",
       "params": {
-        "position": [
-          "-(arm_height)",
-          "bolt_y_offset",
-          "-(plywood_thickness + (bolt_offset))"
-        ],
+        "sketch": "Vertical bolt seat 2",
+        "axis": {
+          "origin": [
+            "-(arm_height)",
+            "bolt_y_offset",
+            "-((plywood_thickness + (bolt_offset)) + (bolt_spacing))"
+          ],
+          "dir": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "angle": 360,
+        "operation": "cut",
         "targets": [
           "CornerBracket"
-        ],
-        "diameter": "(head_diameter + (head_clearance)) + (bolt_hole_edge_relief * 2)",
-        "depth": "bolt_hole_edge_relief",
-        "direction": [
-          1.0,
-          0.0,
-          0.0
-        ]
-      }
-    },
-    {
-      "command": "solid.hole",
-      "params": {
-        "position": [
-          0,
-          "bolt_y_offset",
-          "-(plywood_thickness + (bolt_offset))"
-        ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": "(bolt_diameter + (bolt_clearance)) + (bolt_hole_edge_relief * 2)",
-        "depth": "bolt_hole_edge_relief",
-        "direction": [
-          -1.0,
-          0.0,
-          0.0
-        ]
-      }
-    },
-    {
-      "command": "solid.hole",
-      "params": {
-        "position": [
-          "-(arm_height)",
-          "bolt_y_offset",
-          "-((plywood_thickness + (bolt_offset)) + (bolt_spacing))"
-        ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": "head_diameter + (head_clearance)",
-        "depth": "head_recess",
-        "direction": [
-          1.0,
-          0.0,
-          0.0
-        ]
-      }
-    },
-    {
-      "command": "solid.hole",
-      "params": {
-        "position": [
-          "(-(arm_height)) + (head_recess)",
-          "bolt_y_offset",
-          "-((plywood_thickness + (bolt_offset)) + (bolt_spacing))"
-        ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": "bolt_diameter + (bolt_clearance)",
-        "depth": "arm_height - (head_recess)",
-        "direction": [
-          1.0,
-          0.0,
-          0.0
-        ],
-        "type": "countersink",
-        "cs_diameter": "head_diameter + (head_clearance)",
-        "cs_angle": 90
-      }
-    },
-    {
-      "command": "solid.hole",
-      "params": {
-        "position": [
-          "-(arm_height)",
-          "bolt_y_offset",
-          "-((plywood_thickness + (bolt_offset)) + (bolt_spacing))"
-        ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": "(head_diameter + (head_clearance)) + (bolt_hole_edge_relief * 2)",
-        "depth": "bolt_hole_edge_relief",
-        "direction": [
-          1.0,
-          0.0,
-          0.0
-        ]
-      }
-    },
-    {
-      "command": "solid.hole",
-      "params": {
-        "position": [
-          0,
-          "bolt_y_offset",
-          "-((plywood_thickness + (bolt_offset)) + (bolt_spacing))"
-        ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": "(bolt_diameter + (bolt_clearance)) + (bolt_hole_edge_relief * 2)",
-        "depth": "bolt_hole_edge_relief",
-        "direction": [
-          -1.0,
-          0.0,
-          0.0
         ]
       }
     }

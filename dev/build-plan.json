@@ -117,7 +117,7 @@
     {
       "artifact_options": {},
       "artifacts": [],
-      "built_source_sha": "ebabf95a2f0b670e11edd88452797c1aa58a0eb0",
+      "built_source_sha": "f048a95dcf14c44e616d901ce871f0d6baf6b850",
       "commands": "models/corner-bracket/solidcraft.json",
       "dependencies": [],
       "drawings": [],
@@ -340,7 +340,7 @@
     {
       "artifact_options": {},
       "artifacts": [],
-      "built_source_sha": "ebabf95a2f0b670e11edd88452797c1aa58a0eb0",
+      "built_source_sha": "f048a95dcf14c44e616d901ce871f0d6baf6b850",
       "commands": "models/hub75-display2/solidcraft.json",
       "dependencies": [
         "corner-bracket",
@@ -1562,7 +1562,7 @@
     {
       "artifact_options": {},
       "artifacts": [],
-      "built_source_sha": "ebabf95a2f0b670e11edd88452797c1aa58a0eb0",
+      "built_source_sha": "f048a95dcf14c44e616d901ce871f0d6baf6b850",
       "commands": "models/hub75-wood-frame/solidcraft.json",
       "dependencies": [
         "corner-bracket",
@@ -2384,5 +2384,5 @@
     "version": "0.50.0"
   },
   "source_ref": "dev",
-  "source_sha": "ebabf95a2f0b670e11edd88452797c1aa58a0eb0"
+  "source_sha": "f048a95dcf14c44e616d901ce871f0d6baf6b850"
 }
