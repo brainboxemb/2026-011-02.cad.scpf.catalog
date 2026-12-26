@@ -7,7 +7,7 @@ recessed M5 clearance seats.
 """
 from math import sqrt
 
-from scpf import CountersinkHole, Edges, Hole, Polygon2D, Sketch, component
+from scpf import Axis, AxisLine, Edges, Polygon2D, Sketch, component
 
 
 @component
@@ -34,50 +34,41 @@ class CornerBracket:
     head_recess = 1.0
     bolt_hole_edge_relief = 0.2
 
-    def _bolt_seat(
-        self,
-        body,
-        *,
-        outside,
-        direction,
-        countersink_entry,
-        inside,
-        inside_direction,
-    ):
-        """Apply one preserved flat-bottom screw-head seat as native features."""
-        through_d = self.bolt_diameter + self.bolt_clearance
-        head_d = self.head_diameter + self.head_clearance
-        wall_depth = self.arm_height - self.head_recess
+    def _bolt_seat(self, body, *, name, outside, axis):
+        """Cut the full concentric screw seat from one axial section."""
+        bore = (self.bolt_diameter + self.bolt_clearance) / 2
+        head = (self.head_diameter + self.head_clearance) / 2
+        relief = self.bolt_hole_edge_relief
+        recess = self.head_recess
+        thickness = self.arm_height
+        # A 90-degree included cone has a 45-degree half-angle.
+        cone_end = recess + head - bore
 
-        # The OpenSCAD reference intentionally separates these operations.
-        # Do not replace them with one oversized countersink: the first 1 mm is
-        # cylindrical, then a 90-degree cone transitions to the through bore.
-        body = body + Hole(
-            d=head_d,
-            depth=self.head_recess,
-            direction=direction,
-        ).at(*outside)
+        # (depth into the arm, radius). Both edge reliefs are shallow
+        # cylindrical steps, not chamfers. Keep the original fixing geometry.
+        section = (
+            (0, 0),
+            (0, head + relief),
+            (relief, head + relief),
+            (relief, head),
+            (recess, head),
+            (cone_end, bore),
+            (thickness - relief, bore),
+            (thickness - relief, bore + relief),
+            (thickness, bore + relief),
+            (thickness, 0),
+        )
+        x, y, z = outside
+        # Both axes lie in the same XZ section plane. The horizontal
+        # arm drills towards -Z, the vertical arm towards +X.
+        if axis == Axis.Z:
+            points = [(x + radius, z - depth) for depth, radius in section]
+        else:
+            points = [(x + depth, z + radius) for depth, radius in section]
 
-        body = body + CountersinkHole(
-            d=through_d,
-            countersink_d=head_d,
-            countersink_angle=90,
-            depth=wall_depth,
-            direction=direction,
-        ).at(*countersink_entry)
-
-        # Shallow flat edge reliefs are separate from the head seat itself.
-        body = body + Hole(
-            d=head_d + 2 * self.bolt_hole_edge_relief,
-            depth=self.bolt_hole_edge_relief,
-            direction=direction,
-        ).at(*outside)
-        body = body + Hole(
-            d=through_d + 2 * self.bolt_hole_edge_relief,
-            depth=self.bolt_hole_edge_relief,
-            direction=inside_direction,
-        ).at(*inside)
-        return body
+        with Sketch(name=name, plane="XZ", offset=y) as profile:
+            Polygon2D(points, plane="XZ", world=True)
+        return body - profile.revolve(axis=AxisLine(axis, origin=outside))
 
     def build(self):
         w = self.arm_height
@@ -198,24 +189,20 @@ class CornerBracket:
         second = first + self.bolt_spacing
         y = self.bolt_y_offset
 
-        for x in (first, second):
+        for index, x in enumerate((first, second), 1):
             body = self._bolt_seat(
                 body,
+                name=f"Horizontal bolt seat {index}",
                 outside=(x, y, w),
-                direction=(0, 0, -1),
-                countersink_entry=(x, y, w - self.head_recess),
-                inside=(x, y, 0),
-                inside_direction=(0, 0, 1),
+                axis=Axis.Z,
             )
 
-        for z in (-first, -second):
+        for index, z in enumerate((-first, -second), 1):
             body = self._bolt_seat(
                 body,
+                name=f"Vertical bolt seat {index}",
                 outside=(-w, y, z),
-                direction=(1, 0, 0),
-                countersink_entry=(-w + self.head_recess, y, z),
-                inside=(0, y, z),
-                inside_direction=(-1, 0, 0),
+                axis=Axis.X,
             )
 
         return body
