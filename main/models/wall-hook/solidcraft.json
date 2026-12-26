@@ -16,8 +16,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
-        "name": "d1_WallHook__Sharp hook side profile"
+        "name": "d1_WallHook__Sharp hook side profile",
+        "plane": "XZ"
       }
     },
     {
@@ -25,12 +25,12 @@
       "params": {
         "points": [
           [
-            0.0,
-            -0.0
+            0,
+            0
           ],
           [
             6.0,
-            -0.0
+            0
           ],
           [
             32.0,
@@ -57,7 +57,7 @@
             -57.0
           ],
           [
-            0.0,
+            0,
             -57.0
           ]
         ],
@@ -82,9 +82,9 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 15.0,
         "direction": "symmetric",
-        "body_name": "WallHook"
+        "body_name": "WallHook",
+        "distance": 15.0
       }
     },
     {
@@ -94,12 +94,12 @@
           [
             0.0,
             0.0,
-            0.0
+            -0.0
           ],
           [
             6.0,
             0.0,
-            0.0
+            -0.0
           ],
           [
             32.0,
@@ -144,8 +144,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
-        "name": "d1_WallHook__Sharp triangular gusset window"
+        "name": "d1_WallHook__Sharp triangular gusset window",
+        "plane": "XZ"
       }
     },
     {
@@ -180,12 +180,12 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 15.0,
         "direction": "symmetric",
         "operation": "cut",
         "targets": [
           "WallHook"
-        ]
+        ],
+        "distance": 15.0
       }
     },
     {
@@ -219,7 +219,7 @@
         "diameter": 8.0,
         "base": [
           6.0,
-          0,
+          0.0,
           17.0
         ],
         "axis": "X",
@@ -256,8 +256,8 @@
       "bind": {
         "$d1_WallHook_topology_edges_1": {
           "field": "edges",
-          "boundary_of": "$d1_WallHook_topology_face_1",
-          "body": "WallHook"
+          "body": "WallHook",
+          "boundary_of": "$d1_WallHook_topology_face_1"
         }
       }
     },
@@ -288,8 +288,8 @@
       "bind": {
         "$d1_WallHook_topology_edges_2": {
           "field": "edges",
-          "boundary_of": "$d1_WallHook_topology_face_2",
           "body": "WallHook",
+          "boundary_of": "$d1_WallHook_topology_face_2",
           "prepend": "$d1_WallHook_topology_edges_1"
         }
       }
@@ -297,9 +297,9 @@
     {
       "command": "solid.chamfer",
       "params": {
-        "edges": "$d1_WallHook_topology_edges_2",
+        "body": "WallHook",
         "distance": 1.5,
-        "body": "WallHook"
+        "edges": "$d1_WallHook_topology_edges_2"
       }
     },
     {

@@ -94,13 +94,13 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "positive",
         "operation": "cut",
         "targets": [
           "Plate"
         ],
         "name": "Vent",
-        "distance": 4,
-        "direction": "positive"
+        "distance": 4
       }
     },
     {

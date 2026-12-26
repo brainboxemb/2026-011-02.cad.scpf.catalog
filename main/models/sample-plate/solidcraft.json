@@ -16,8 +16,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XY",
-        "name": "d1_SamplePlate__Base"
+        "name": "d1_SamplePlate__Base",
+        "plane": "XY"
       }
     },
     {
@@ -40,9 +40,9 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 8.0,
         "direction": "positive",
-        "body_name": "SamplePlate"
+        "body_name": "SamplePlate",
+        "distance": 8.0
       }
     },
     {
@@ -123,7 +123,7 @@
       "params": {
         "center": [
           -28.0,
-          0.0
+          0
         ],
         "diameter": 8
       }
@@ -135,13 +135,13 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "SamplePlate"
         ],
         "name": "Holes",
-        "through_all": true,
-        "direction": "negative"
+        "through_all": true
       }
     },
     {
@@ -175,59 +175,21 @@
         "operation": "join",
         "targets": [
           "SamplePlate"
-        ],
-        "references": [
-          {
-            "edge": [
-              -40.0,
-              0.0,
-              8.0
-            ],
-            "distance": 40.0
-          },
-          {
-            "edge": [
-              0.0,
-              -25.0,
-              8.0
-            ],
-            "distance": 25.0
-          }
         ]
       }
     },
     {
-      "command": "sketch.create",
+      "command": "solid.hole",
       "params": {
-        "plane": "XY",
-        "name": "d1_SamplePlate__Bore",
-        "offset": 22.0
-      }
-    },
-    {
-      "command": "sketch.circle.center",
-      "params": {
-        "center": [
+        "position": [
           0.0,
-          0.0
+          0.0,
+          22.0
         ],
-        "diameter": 12
-      }
-    },
-    {
-      "command": "sketch.finish",
-      "params": {}
-    },
-    {
-      "command": "solid.extrude",
-      "params": {
-        "distance": 22.0,
-        "direction": "negative",
-        "operation": "cut",
+        "diameter": 12,
         "targets": [
           "SamplePlate"
-        ],
-        "name": "Bore"
+        ]
       }
     },
     {

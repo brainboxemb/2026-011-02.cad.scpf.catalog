@@ -47,7 +47,7 @@
       "command": "sketch.create",
       "params": {
         "plane": "XY",
-        "name": "d1_Hub75Panel__Hub75Panel rear start",
+        "name": "d1_Hub75Panel__Hub75Panel taper start",
         "offset": 2.0
       }
     },
@@ -69,41 +69,10 @@
       "params": {}
     },
     {
-      "command": "sketch.create",
+      "command": "solid.extrude",
       "params": {
-        "plane": "XY",
-        "name": "d1_Hub75Panel__Hub75Panel rear perimeter",
-        "offset": 14.5
-      }
-    },
-    {
-      "command": "sketch.rectangle.two_point",
-      "params": {
-        "p0": [
-          -78.6,
-          -158.605
-        ],
-        "p1": [
-          78.6,
-          158.605
-        ]
-      }
-    },
-    {
-      "command": "sketch.finish",
-      "params": {}
-    },
-    {
-      "command": "solid.loft",
-      "params": {
-        "sections": [
-          {
-            "sketch": "d1_Hub75Panel__Hub75Panel rear start"
-          },
-          {
-            "sketch": "d1_Hub75Panel__Hub75Panel rear perimeter"
-          }
-        ],
+        "distance": 12.5,
+        "taper": "-5.71059 deg",
         "operation": "join",
         "targets": [
           "Hub75Panel"
@@ -1233,13 +1202,13 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "Hub75Panel"
         ],
         "name": "Achtervakken met afgeronde hoeken en versmallingen",
-        "distance": 12.5,
-        "direction": "negative"
+        "distance": 12.5
       }
     },
     {
@@ -1963,8 +1932,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
-        "name": "d1_Hub75Panel__Vlakke zijwand trim links"
+        "name": "d1_Hub75Panel__Vlakke zijwand trim links",
+        "plane": "XZ"
       }
     },
     {
@@ -2004,19 +1973,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 321.71,
         "direction": "symmetric",
         "operation": "cut",
         "targets": [
           "Hub75Panel"
-        ]
+        ],
+        "distance": 321.71
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
-        "name": "d1_Hub75Panel__Vlakke zijwand trim rechts"
+        "name": "d1_Hub75Panel__Vlakke zijwand trim rechts",
+        "plane": "XZ"
       }
     },
     {
@@ -2056,12 +2025,12 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 321.71,
         "direction": "symmetric",
         "operation": "cut",
         "targets": [
           "Hub75Panel"
-        ]
+        ],
+        "distance": 321.71
       }
     },
     {

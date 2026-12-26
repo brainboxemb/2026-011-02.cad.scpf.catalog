@@ -47,8 +47,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCenter__Center base profile",
+        "plane": "XZ",
         "offset": "-(mid_size - (mid_size) + 14.5 mm)"
       }
     },
@@ -479,16 +479,16 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "mid_base",
         "direction": "negative",
-        "body_name": "Hub75FrameCouplerCenter"
+        "body_name": "Hub75FrameCouplerCenter",
+        "distance": "mid_base"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCenter__Center guide profiles",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm"
       }
     },
@@ -1211,12 +1211,12 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "mid_guide + 0.05 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerCenter"
-        ]
+        ],
+        "distance": "mid_guide + 0.05 mm"
       }
     },
     {
@@ -1261,7 +1261,7 @@
         "base": [
           "-(mid_size - (mid_size) + 8 mm)",
           "((-(mid_size - (mid_size) + 14.5 mm)) - (mid_base / 2)) + (-((mid_base + 0.2 mm) / 2))",
-          0
+          0.0
         ],
         "axis": "Y",
         "operation": "cut",
@@ -1278,7 +1278,7 @@
         "base": [
           "-(mid_size - (mid_size) + 8 mm)",
           "(-(mid_size - (mid_size) + 14.5 mm)) - (mid_base) + 0.1 mm + -0.1 mm",
-          0
+          0.0
         ],
         "axis": "Y",
         "operation": "cut",
@@ -1295,7 +1295,7 @@
         "base": [
           "-(mid_size - (mid_size) + 8 mm)",
           "((-(mid_size - (mid_size) + 14.5 mm)) - ((mid_size - (mid_size) + 0.9 mm) / 2)) + (-((mid_size - (mid_size) + 0.9 mm) / 2))",
-          0
+          0.0
         ],
         "axis": "Y",
         "operation": "cut",
@@ -1394,8 +1394,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCenter__center seam guide slice 1",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 8) * 0)"
       }
     },
@@ -1542,19 +1542,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 8 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerCenter"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 8 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCenter__center seam guide slice 2",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 8) * 1)"
       }
     },
@@ -1701,19 +1701,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 8 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerCenter"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 8 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCenter__center seam guide slice 3",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 8) * 2)"
       }
     },
@@ -1860,19 +1860,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 8 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerCenter"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 8 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCenter__center seam guide slice 4",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 8) * 3)"
       }
     },
@@ -2019,19 +2019,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 8 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerCenter"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 8 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCenter__center seam guide slice 5",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 8) * 4)"
       }
     },
@@ -2178,19 +2178,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 8 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerCenter"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 8 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCenter__center seam guide slice 6",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 8) * 5)"
       }
     },
@@ -2337,19 +2337,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 8 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerCenter"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 8 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCenter__center seam guide slice 7",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 8) * 6)"
       }
     },
@@ -2496,19 +2496,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 8 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerCenter"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 8 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCenter__center seam guide slice 8",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 8) * 7)"
       }
     },
@@ -2655,12 +2655,12 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 8 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerCenter"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 8 + 0.01 mm"
       }
     },
     {

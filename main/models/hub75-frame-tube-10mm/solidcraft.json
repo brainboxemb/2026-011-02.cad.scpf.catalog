@@ -11,8 +11,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "YZ",
-        "name": "Tube outer profile"
+        "name": "Tube outer profile",
+        "plane": "YZ"
       }
     },
     {
@@ -32,16 +32,16 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "length",
         "direction": "symmetric",
-        "body_name": "Hub75FrameTube10mm"
+        "body_name": "Hub75FrameTube10mm",
+        "distance": "length"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "YZ",
-        "name": "Tube bore profile"
+        "name": "Tube bore profile",
+        "plane": "YZ"
       }
     },
     {
@@ -61,12 +61,12 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "length + 2 mm",
         "direction": "symmetric",
         "operation": "cut",
         "targets": [
           "Hub75FrameTube10mm"
-        ]
+        ],
+        "distance": "length + 2 mm"
       }
     },
     {

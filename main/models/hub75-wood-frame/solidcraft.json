@@ -48,8 +48,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
-        "name": "d1_Hub75PanelBasic__Profile"
+        "name": "d1_Hub75PanelBasic__Profile",
+        "plane": "XZ"
       }
     },
     {
@@ -89,9 +89,9 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 14.5,
         "direction": "symmetric",
-        "body_name": "Hub75PanelBasic"
+        "body_name": "Hub75PanelBasic",
+        "distance": 14.5
       }
     },
     {
@@ -677,8 +677,8 @@
         "plane": {
           "origin": [
             57.292893218813454,
-            12.707106781186548,
-            0.0
+            "bracket_width / 2 + 0.707107 mm",
+            0
           ],
           "x_dir": [
             0.7071067811865476,
@@ -740,8 +740,8 @@
         "plane": {
           "origin": [
             57.292893218813454,
-            -12.707106781186548,
-            0.0
+            "-(bracket_width / 2 + 0.707107 mm)",
+            0
           ],
           "x_dir": [
             0.7071067811865476,
@@ -802,8 +802,8 @@
       "params": {
         "plane": {
           "origin": [
-            0.0,
-            9.292893218813452,
+            0,
+            "((bracket_width / 2) - 2 mm) - 0.707107 mm",
             -60.707106781186546
           ],
           "x_dir": [
@@ -865,8 +865,8 @@
       "params": {
         "plane": {
           "origin": [
-            0.0,
-            -9.292893218813452,
+            0,
+            "-(((bracket_width / 2) - 2 mm) - 0.707107 mm)",
             -60.707106781186546
           ],
           "x_dir": [
@@ -924,334 +924,378 @@
       }
     },
     {
-      "command": "solid.hole",
+      "command": "sketch.create",
       "params": {
-        "position": [
-          24.0,
-          0.0,
-          12.0
+        "name": "d6_CornerBracket__Horizontal bolt seat 1",
+        "plane": "XZ"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            24.0,
+            -12.0
+          ],
+          [
+            29.4,
+            -12.0
+          ],
+          [
+            29.4,
+            -11.8
+          ],
+          [
+            29.2,
+            -11.8
+          ],
+          [
+            29.2,
+            -11.0
+          ],
+          [
+            26.7,
+            -8.5
+          ],
+          [
+            26.7,
+            -0.1999999999999993
+          ],
+          [
+            26.9,
+            -0.1999999999999993
+          ],
+          [
+            26.9,
+            0
+          ],
+          [
+            24.0,
+            0
+          ]
         ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": 10.4,
-        "depth": 1.0,
-        "direction": [
-          0.0,
-          0.0,
-          -1.0
+        "closed": true,
+        "ids": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j"
         ]
       }
     },
     {
-      "command": "solid.hole",
-      "params": {
-        "position": [
-          24.0,
-          0.0,
-          11.0
-        ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": 5.4,
-        "depth": 11.0,
-        "direction": [
-          0.0,
-          0.0,
-          -1.0
-        ],
-        "type": "countersink",
-        "cs_diameter": 10.4,
-        "cs_angle": 90
-      }
+      "command": "sketch.finish",
+      "params": {}
     },
     {
-      "command": "solid.hole",
+      "command": "solid.revolve",
       "params": {
-        "position": [
-          24.0,
-          0.0,
-          12.0
-        ],
+        "sketch": "d6_CornerBracket__Horizontal bolt seat 1",
+        "axis": {
+          "origin": [
+            24.0,
+            0.0,
+            12.0
+          ],
+          "dir": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "angle": 360,
+        "operation": "cut",
         "targets": [
           "CornerBracket"
-        ],
-        "diameter": 10.8,
-        "depth": 0.2,
-        "direction": [
-          0.0,
-          0.0,
-          -1.0
         ]
       }
     },
     {
-      "command": "solid.hole",
+      "command": "sketch.create",
       "params": {
-        "position": [
-          24.0,
-          0.0,
-          0
+        "name": "d6_CornerBracket__Horizontal bolt seat 2",
+        "plane": "XZ"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            42.0,
+            -12.0
+          ],
+          [
+            47.4,
+            -12.0
+          ],
+          [
+            47.4,
+            -11.8
+          ],
+          [
+            47.2,
+            -11.8
+          ],
+          [
+            47.2,
+            -11.0
+          ],
+          [
+            44.7,
+            -8.5
+          ],
+          [
+            44.7,
+            -0.1999999999999993
+          ],
+          [
+            44.9,
+            -0.1999999999999993
+          ],
+          [
+            44.9,
+            0
+          ],
+          [
+            42.0,
+            0
+          ]
         ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": 5.800000000000001,
-        "depth": 0.2,
-        "direction": [
-          0.0,
-          0.0,
-          1.0
+        "closed": true,
+        "ids": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j"
         ]
       }
     },
     {
-      "command": "solid.hole",
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.revolve",
       "params": {
-        "position": [
-          42.0,
-          0.0,
-          12.0
-        ],
+        "sketch": "d6_CornerBracket__Horizontal bolt seat 2",
+        "axis": {
+          "origin": [
+            42.0,
+            0.0,
+            12.0
+          ],
+          "dir": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "angle": 360,
+        "operation": "cut",
         "targets": [
           "CornerBracket"
-        ],
-        "diameter": 10.4,
-        "depth": 1.0,
-        "direction": [
-          0.0,
-          0.0,
-          -1.0
         ]
       }
     },
     {
-      "command": "solid.hole",
+      "command": "sketch.create",
       "params": {
-        "position": [
-          42.0,
-          0.0,
-          11.0
-        ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": 5.4,
-        "depth": 11.0,
-        "direction": [
-          0.0,
-          0.0,
-          -1.0
-        ],
-        "type": "countersink",
-        "cs_diameter": 10.4,
-        "cs_angle": 90
+        "name": "d6_CornerBracket__Vertical bolt seat 1",
+        "plane": "XZ"
       }
     },
     {
-      "command": "solid.hole",
+      "command": "sketch.line",
       "params": {
-        "position": [
-          42.0,
-          0.0,
-          12.0
+        "points": [
+          [
+            -12.0,
+            24.0
+          ],
+          [
+            -12.0,
+            18.6
+          ],
+          [
+            -11.8,
+            18.6
+          ],
+          [
+            -11.8,
+            18.8
+          ],
+          [
+            -11.0,
+            18.8
+          ],
+          [
+            -8.5,
+            21.3
+          ],
+          [
+            -0.1999999999999993,
+            21.3
+          ],
+          [
+            -0.1999999999999993,
+            21.1
+          ],
+          [
+            0,
+            21.1
+          ],
+          [
+            0,
+            24.0
+          ]
         ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": 10.8,
-        "depth": 0.2,
-        "direction": [
-          0.0,
-          0.0,
-          -1.0
+        "closed": true,
+        "ids": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j"
         ]
       }
     },
     {
-      "command": "solid.hole",
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.revolve",
       "params": {
-        "position": [
-          42.0,
-          0.0,
-          0
-        ],
+        "sketch": "d6_CornerBracket__Vertical bolt seat 1",
+        "axis": {
+          "origin": [
+            -12.0,
+            0.0,
+            -24.0
+          ],
+          "dir": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "angle": 360,
+        "operation": "cut",
         "targets": [
           "CornerBracket"
-        ],
-        "diameter": 5.800000000000001,
-        "depth": 0.2,
-        "direction": [
-          0.0,
-          0.0,
-          1.0
         ]
       }
     },
     {
-      "command": "solid.hole",
+      "command": "sketch.create",
       "params": {
-        "position": [
-          -12.0,
-          0.0,
-          -24.0
+        "name": "d6_CornerBracket__Vertical bolt seat 2",
+        "plane": "XZ"
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [
+            -12.0,
+            42.0
+          ],
+          [
+            -12.0,
+            36.6
+          ],
+          [
+            -11.8,
+            36.6
+          ],
+          [
+            -11.8,
+            36.8
+          ],
+          [
+            -11.0,
+            36.8
+          ],
+          [
+            -8.5,
+            39.3
+          ],
+          [
+            -0.1999999999999993,
+            39.3
+          ],
+          [
+            -0.1999999999999993,
+            39.1
+          ],
+          [
+            0,
+            39.1
+          ],
+          [
+            0,
+            42.0
+          ]
         ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": 10.4,
-        "depth": 1.0,
-        "direction": [
-          1.0,
-          0.0,
-          0.0
+        "closed": true,
+        "ids": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j"
         ]
       }
     },
     {
-      "command": "solid.hole",
-      "params": {
-        "position": [
-          -11.0,
-          0.0,
-          -24.0
-        ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": 5.4,
-        "depth": 11.0,
-        "direction": [
-          1.0,
-          0.0,
-          0.0
-        ],
-        "type": "countersink",
-        "cs_diameter": 10.4,
-        "cs_angle": 90
-      }
+      "command": "sketch.finish",
+      "params": {}
     },
     {
-      "command": "solid.hole",
+      "command": "solid.revolve",
       "params": {
-        "position": [
-          -12.0,
-          0.0,
-          -24.0
-        ],
+        "sketch": "d6_CornerBracket__Vertical bolt seat 2",
+        "axis": {
+          "origin": [
+            -12.0,
+            0.0,
+            -42.0
+          ],
+          "dir": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "angle": 360,
+        "operation": "cut",
         "targets": [
           "CornerBracket"
-        ],
-        "diameter": 10.8,
-        "depth": 0.2,
-        "direction": [
-          1.0,
-          0.0,
-          0.0
-        ]
-      }
-    },
-    {
-      "command": "solid.hole",
-      "params": {
-        "position": [
-          0,
-          0.0,
-          -24.0
-        ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": 5.800000000000001,
-        "depth": 0.2,
-        "direction": [
-          -1.0,
-          0.0,
-          0.0
-        ]
-      }
-    },
-    {
-      "command": "solid.hole",
-      "params": {
-        "position": [
-          -12.0,
-          0.0,
-          -42.0
-        ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": 10.4,
-        "depth": 1.0,
-        "direction": [
-          1.0,
-          0.0,
-          0.0
-        ]
-      }
-    },
-    {
-      "command": "solid.hole",
-      "params": {
-        "position": [
-          -11.0,
-          0.0,
-          -42.0
-        ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": 5.4,
-        "depth": 11.0,
-        "direction": [
-          1.0,
-          0.0,
-          0.0
-        ],
-        "type": "countersink",
-        "cs_diameter": 10.4,
-        "cs_angle": 90
-      }
-    },
-    {
-      "command": "solid.hole",
-      "params": {
-        "position": [
-          -12.0,
-          0.0,
-          -42.0
-        ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": 10.8,
-        "depth": 0.2,
-        "direction": [
-          1.0,
-          0.0,
-          0.0
-        ]
-      }
-    },
-    {
-      "command": "solid.hole",
-      "params": {
-        "position": [
-          0,
-          0.0,
-          -42.0
-        ],
-        "targets": [
-          "CornerBracket"
-        ],
-        "diameter": 5.800000000000001,
-        "depth": 0.2,
-        "direction": [
-          -1.0,
-          0.0,
-          0.0
         ]
       }
     },
@@ -1327,7 +1371,7 @@
     {
       "command": "parameters.add",
       "params": {
-        "name": "glazing_wood_depth",
+        "name": "glazing_wood_width",
         "expression": "12",
         "unit": "mm"
       }
@@ -1335,7 +1379,7 @@
     {
       "command": "parameters.add",
       "params": {
-        "name": "glazing_wood_width",
+        "name": "glazing_wood_depth",
         "expression": "12",
         "unit": "mm"
       }
@@ -1354,8 +1398,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
-        "name": "d7_GlassStrip__Profile"
+        "name": "d7_GlassStrip__Profile",
+        "plane": "XZ"
       }
     },
     {
@@ -1395,9 +1439,9 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "glazing_wood_depth",
         "direction": "positive",
-        "body_name": "GlassStrip"
+        "body_name": "GlassStrip",
+        "distance": "glazing_wood_depth"
       }
     },
     {
@@ -1446,8 +1490,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
-        "name": "d8_GlassStrip_2__Profile"
+        "name": "d8_GlassStrip_2__Profile",
+        "plane": "XZ"
       }
     },
     {
@@ -1487,9 +1531,9 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "glazing_wood_depth",
         "direction": "positive",
-        "body_name": "GlassStrip_2"
+        "body_name": "GlassStrip_2",
+        "distance": "glazing_wood_depth"
       }
     },
     {

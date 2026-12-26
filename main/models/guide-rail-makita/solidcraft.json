@@ -11,8 +11,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
-        "name": "Guide rail profile - makita"
+        "name": "Guide rail profile - makita",
+        "plane": "XZ"
       }
     },
     {
@@ -20,11 +20,11 @@
       "params": {
         "points": [
           [
-            0.0,
-            -0.0
+            0,
+            0
           ],
           [
-            0.0,
+            0,
             -8.797
           ],
           [
@@ -365,11 +365,11 @@
           ],
           [
             64.124,
-            -0.0
+            0
           ],
           [
             60.684,
-            -0.0
+            0
           ],
           [
             60.684,
@@ -397,11 +397,11 @@
           ],
           [
             51.908,
-            -0.0
+            0
           ],
           [
             48.467,
-            -0.0
+            0
           ],
           [
             48.467,
@@ -413,7 +413,7 @@
           ],
           [
             16.255,
-            -0.0
+            0
           ]
         ],
         "closed": true,
@@ -527,9 +527,9 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "length",
         "direction": "symmetric",
-        "body_name": "GuideRail"
+        "body_name": "GuideRail",
+        "distance": "length"
       }
     },
     {

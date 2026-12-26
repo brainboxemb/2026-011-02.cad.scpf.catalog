@@ -47,8 +47,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge base profile",
+        "plane": "XZ",
         "offset": "-(mid_size - (mid_size) + 14.5 mm)"
       }
     },
@@ -467,16 +467,16 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "mid_base",
         "direction": "negative",
-        "body_name": "Hub75FrameCouplerEdgeTube"
+        "body_name": "Hub75FrameCouplerEdgeTube",
+        "distance": "mid_base"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge guide stock",
+        "plane": "XZ",
         "offset": "-(mid_size - (mid_size) + 14.5 mm)"
       }
     },
@@ -895,12 +895,12 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "mid_guide",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "mid_guide"
       }
     },
     {
@@ -958,8 +958,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__Edge outside-stem T clip",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - (mid_base)) - 1 mm"
       }
     },
@@ -1034,12 +1034,12 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "mid_base + (mid_guide) + 2 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "mid_base + (mid_guide) + 2 mm"
       }
     },
     {
@@ -1115,8 +1115,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge rail relief slice 1",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 0)"
       }
     },
@@ -1291,19 +1291,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge rail relief slice 2",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 1)"
       }
     },
@@ -1478,19 +1478,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge rail relief slice 3",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 2)"
       }
     },
@@ -1665,19 +1665,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge rail relief slice 4",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 3)"
       }
     },
@@ -1852,19 +1852,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge rail relief slice 5",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 4)"
       }
     },
@@ -2039,19 +2039,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge rail relief slice 6",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 5)"
       }
     },
@@ -2226,19 +2226,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge rail relief slice 7",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 6)"
       }
     },
@@ -2413,19 +2413,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge rail relief slice 8",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 7)"
       }
     },
@@ -2600,19 +2600,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge rail relief slice 9",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 8)"
       }
     },
@@ -2787,19 +2787,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge rail relief slice 10",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 9)"
       }
     },
@@ -2974,19 +2974,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge rail relief slice 11",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 10)"
       }
     },
@@ -3161,19 +3161,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge rail relief slice 12",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 11)"
       }
     },
@@ -3348,19 +3348,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__Edge guide-end rounding 1",
+        "plane": "XZ",
         "offset": "-(mid_size - (mid_size) + 14.5 mm)"
       }
     },
@@ -3425,19 +3425,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "mid_guide",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "mid_guide"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__Edge guide-end rounding 2",
+        "plane": "XZ",
         "offset": "-(mid_size - (mid_size) + 14.5 mm)"
       }
     },
@@ -3502,19 +3502,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "mid_guide",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "mid_guide"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__Edge guide-end rounding 3",
+        "plane": "XZ",
         "offset": "-(mid_size - (mid_size) + 14.5 mm)"
       }
     },
@@ -3579,19 +3579,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "mid_guide",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "mid_guide"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__Edge guide-end rounding 4",
+        "plane": "XZ",
         "offset": "-(mid_size - (mid_size) + 14.5 mm)"
       }
     },
@@ -3656,19 +3656,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "mid_guide",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "mid_guide"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__Edge guide-end rounding 5",
+        "plane": "XZ",
         "offset": "-(mid_size - (mid_size) + 14.5 mm)"
       }
     },
@@ -3733,19 +3733,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "mid_guide",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "mid_guide"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__Edge guide-end rounding 6",
+        "plane": "XZ",
         "offset": "-(mid_size - (mid_size) + 14.5 mm)"
       }
     },
@@ -3810,12 +3810,12 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "mid_guide",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "mid_guide"
       }
     },
     {
@@ -3907,8 +3907,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge seam guide slice 1",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 16) * 0)"
       }
     },
@@ -4055,19 +4055,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge seam guide slice 2",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 16) * 1)"
       }
     },
@@ -4214,19 +4214,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge seam guide slice 3",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 16) * 2)"
       }
     },
@@ -4373,19 +4373,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge seam guide slice 4",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 16) * 3)"
       }
     },
@@ -4532,19 +4532,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge seam guide slice 5",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 16) * 4)"
       }
     },
@@ -4691,19 +4691,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge seam guide slice 6",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 16) * 5)"
       }
     },
@@ -4850,19 +4850,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge seam guide slice 7",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 16) * 6)"
       }
     },
@@ -5009,19 +5009,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge seam guide slice 8",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 16) * 7)"
       }
     },
@@ -5168,19 +5168,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge seam guide slice 9",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 16) * 8)"
       }
     },
@@ -5327,19 +5327,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge seam guide slice 10",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 16) * 9)"
       }
     },
@@ -5486,19 +5486,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge seam guide slice 11",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 16) * 10)"
       }
     },
@@ -5645,19 +5645,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge seam guide slice 12",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 16) * 11)"
       }
     },
@@ -5804,19 +5804,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge seam guide slice 13",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 16) * 12)"
       }
     },
@@ -5963,19 +5963,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge seam guide slice 14",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 16) * 13)"
       }
     },
@@ -6122,19 +6122,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge seam guide slice 15",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 16) * 14)"
       }
     },
@@ -6281,19 +6281,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__edge seam guide slice 16",
+        "plane": "XZ",
         "offset": "((-(mid_size - (mid_size) + 14.5 mm)) - 0.05 mm) + (((mid_size - (mid_size) + 4 mm + 0.05 mm) / 16) * 15)"
       }
     },
@@ -6440,19 +6440,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": "(mid_size - (mid_size) + 4 mm + 0.05 mm) / 16 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XY",
         "name": "d1_Hub75FrameCouplerEdgeTube__Panel-pin pass-through section",
+        "plane": "XY",
         "offset": "(-(mid_size - (mid_size) + 8 mm)) - 42 mm"
       }
     },
@@ -6616,19 +6616,10 @@
       }
     },
     {
-      "command": "timeline.suppress",
-      "params": {
-        "features": [
-          "$d1_Hub75FrameCouplerEdgeTube_feature_panel_pin_pass_through_name"
-        ],
-        "suppressed": true
-      }
-    },
-    {
       "command": "sketch.create",
       "params": {
-        "plane": "XY",
         "name": "d1_Hub75FrameCouplerEdgeTube__Vrijloop voor naar binnen geplaatste klemmen",
+        "plane": "XY",
         "offset": 1.8
       }
     },
@@ -6767,19 +6758,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 3.0,
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": 3.0
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XY",
         "name": "d1_Hub75FrameCouplerEdgeTube__Z-schuifrails op 40 mm hartafstand",
+        "plane": "XY",
         "offset": 2.0
       }
     },
@@ -7046,19 +7037,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 14.75,
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": 14.75
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XY",
         "name": "d1_Hub75FrameCouplerEdgeTube__Vrijloop voor klemboog aan de binnenzijde",
+        "plane": "XY",
         "offset": 3.55
       }
     },
@@ -7197,17 +7188,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 0.45,
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": 0.45
       }
     },
     {
       "command": "solid.chamfer",
       "params": {
+        "body": "Hub75FrameCouplerEdgeTube",
+        "distance": 0.18,
         "edges": [
           [
             -17.125,
@@ -7260,16 +7253,14 @@
             16.75
           ]
         ],
-        "distance": 0.18,
-        "body": "Hub75FrameCouplerEdgeTube",
         "distance2": 0.65
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__Symmetrische bulten met R5-overgangen",
+        "plane": "XZ",
         "offset": -17.5
       }
     },
@@ -7624,19 +7615,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 2.45,
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": 2.45
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerEdgeTube__Doorgetrokken basisplaat rondom de twee klemmen",
+        "plane": "XZ",
         "offset": -15.15
       }
     },
@@ -8023,12 +8014,12 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 3.9,
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerEdgeTube"
-        ]
+        ],
+        "distance": 3.9
       }
     },
     {
@@ -8038,6 +8029,15 @@
           "Hub75FrameCouplerEdgeTube"
         ],
         "color": "#B80D0A"
+      }
+    },
+    {
+      "command": "timeline.suppress",
+      "params": {
+        "features": [
+          "$d1_Hub75FrameCouplerEdgeTube_feature_panel_pin_pass_through_name"
+        ],
+        "suppressed": true
       }
     },
     {

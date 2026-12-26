@@ -3,24 +3,9 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            -26.8
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "Omtrek PETG-hoekkap"
+        "name": "Omtrek PETG-hoekkap",
+        "plane": "XY",
+        "offset": -26.8
       }
     },
     {
@@ -29,11 +14,11 @@
         "points": [
           [
             -18.0,
-            0.0
+            0
           ],
           [
             -4.525483399593905,
-            0.0
+            0
           ]
         ],
         "connect": true
@@ -45,7 +30,7 @@
         "points": [
           [
             -4.525483399593905,
-            0.0
+            0
           ],
           [
             -3.1112698372208096,
@@ -115,7 +100,7 @@
             -3.1112698372208096
           ],
           [
-            0.0,
+            0,
             -4.525483399593905
           ]
         ],
@@ -127,11 +112,11 @@
       "params": {
         "points": [
           [
-            0.0,
+            0,
             -4.525483399593905
           ],
           [
-            0.0,
+            0,
             -18.0
           ]
         ],
@@ -142,16 +127,16 @@
       "command": "sketch.arc.center_point",
       "params": {
         "center": [
-          0.0,
-          0.0
+          0,
+          0
         ],
         "start": [
-          0.0,
+          0,
           -18.0
         ],
         "end": [
           -18.0,
-          0.0
+          0
         ],
         "clockwise": true,
         "connect": true
@@ -164,32 +149,17 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 26.6,
         "direction": "positive",
-        "body_name": "MFTRailCornerInsert"
+        "body_name": "MFTRailCornerInsert",
+        "distance": 26.6
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            -22.25
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "PETG-klemlip Y"
+        "name": "PETG-klemlip Y",
+        "plane": "XY",
+        "offset": -22.25
       }
     },
     {
@@ -279,35 +249,20 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 17.5,
         "direction": "positive",
         "operation": "join",
         "targets": [
           "MFTRailCornerInsert"
-        ]
+        ],
+        "distance": 17.5
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            -22.25
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "PETG-klemlip X"
+        "name": "PETG-klemlip X",
+        "plane": "XY",
+        "offset": -22.25
       }
     },
     {
@@ -397,35 +352,20 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 17.5,
         "direction": "positive",
         "operation": "join",
         "targets": [
           "MFTRailCornerInsert"
-        ]
+        ],
+        "distance": 17.5
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            -19.5
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "Opstaande nokken in C-profielen"
+        "name": "Opstaande nokken in C-profielen",
+        "plane": "XY",
+        "offset": -19.5
       }
     },
     {
@@ -515,35 +455,20 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 12.0,
         "direction": "positive",
         "operation": "join",
         "targets": [
           "MFTRailCornerInsert"
-        ]
+        ],
+        "distance": 12.0
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            -19.5
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "Opstaande nok X in C-profiel"
+        "name": "Opstaande nok X in C-profiel",
+        "plane": "XY",
+        "offset": -19.5
       }
     },
     {
@@ -633,12 +558,12 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 12.0,
         "direction": "positive",
         "operation": "join",
         "targets": [
           "MFTRailCornerInsert"
-        ]
+        ],
+        "distance": 12.0
       }
     },
     {

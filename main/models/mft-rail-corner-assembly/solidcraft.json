@@ -49,24 +49,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d1_MountingRailM8__Flat rail blank"
+        "name": "d1_MountingRailM8__Flat rail blank",
+        "plane": "XY"
       }
     },
     {
@@ -115,31 +99,16 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            1.25
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d1_MountingRailM8__Repeat round A"
+        "name": "d1_MountingRailM8__Repeat round A",
+        "plane": "XY",
+        "offset": 1.25
       }
     },
     {
       "command": "sketch.circle.center",
       "params": {
         "center": [
-          0.0,
+          0,
           12.5
         ],
         "diameter": 12.5
@@ -152,36 +121,21 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "MountingRailM8"
         ],
         "name": "Repeat round A",
-        "distance": 2.5,
-        "direction": "negative"
+        "distance": 2.5
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            1.25
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d1_MountingRailM8__Repeat horizontal slot"
+        "name": "d1_MountingRailM8__Repeat horizontal slot",
+        "plane": "XY",
+        "offset": 1.25
       }
     },
     {
@@ -205,43 +159,28 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "MountingRailM8"
         ],
         "name": "Repeat horizontal slot",
-        "distance": 2.5,
-        "direction": "negative"
+        "distance": 2.5
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            1.25
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d1_MountingRailM8__Repeat round B"
+        "name": "d1_MountingRailM8__Repeat round B",
+        "plane": "XY",
+        "offset": 1.25
       }
     },
     {
       "command": "sketch.circle.center",
       "params": {
         "center": [
-          0.0,
+          0,
           62.5
         ],
         "diameter": 12.5
@@ -254,36 +193,21 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "MountingRailM8"
         ],
         "name": "Repeat round B",
-        "distance": 2.5,
-        "direction": "negative"
+        "distance": 2.5
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            1.25
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d1_MountingRailM8__Repeat vertical slot"
+        "name": "d1_MountingRailM8__Repeat vertical slot",
+        "plane": "XY",
+        "offset": 1.25
       }
     },
     {
@@ -307,13 +231,13 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "MountingRailM8"
         ],
         "name": "Repeat vertical slot",
-        "distance": 2.5,
-        "direction": "negative"
+        "distance": 2.5
       }
     },
     {
@@ -357,7 +281,7 @@
         ],
         "fixed": [
           0.0,
-          75.0,
+          3.125,
           0.0
         ]
       }
@@ -383,7 +307,7 @@
         ],
         "fixed": [
           0.0,
-          75.0,
+          3.125,
           0.0
         ]
       }
@@ -409,7 +333,7 @@
         ],
         "fixed": [
           0.0,
-          75.0,
+          3.125,
           0.0
         ]
       }
@@ -435,7 +359,7 @@
         ],
         "fixed": [
           0.0,
-          75.0,
+          3.125,
           0.0
         ]
       }
@@ -600,12 +524,12 @@
         "length": "d2_MFTRailCornerBracket_arm_length",
         "width": "d2_MFTRailCornerBracket_wall_thickness",
         "height": "d2_MFTRailCornerBracket_foot_thickness + 27 mm",
-        "operation": "new",
         "corner": [
           "(d2_MFTRailCornerBracket_arm_length / 2) + (-(d2_MFTRailCornerBracket_arm_length / 2))",
           0,
           "-(d2_MFTRailCornerBracket_foot_thickness + 27 mm)"
         ],
+        "operation": "new",
         "body_name": "MFTRailCornerBracket"
       }
     },
@@ -615,12 +539,12 @@
         "length": "d2_MFTRailCornerBracket_wall_thickness",
         "width": "d2_MFTRailCornerBracket_arm_length",
         "height": "d2_MFTRailCornerBracket_foot_thickness + 27 mm",
-        "operation": "join",
         "corner": [
           0,
           "(d2_MFTRailCornerBracket_arm_length / 2) + (-(d2_MFTRailCornerBracket_arm_length / 2))",
           "-(d2_MFTRailCornerBracket_foot_thickness + 27 mm)"
         ],
+        "operation": "join",
         "targets": [
           "MFTRailCornerBracket"
         ]
@@ -629,24 +553,9 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            -5.0
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d2_MFTRailCornerBracket__Top MFT gusset"
+        "name": "d2_MFTRailCornerBracket__Top MFT gusset",
+        "plane": "XY",
+        "offset": "-(d2_MFTRailCornerBracket_top_gusset_thickness)"
       }
     },
     {
@@ -681,35 +590,20 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "d2_MFTRailCornerBracket_top_gusset_thickness",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "MFTRailCornerBracket"
-        ]
+        ],
+        "distance": "d2_MFTRailCornerBracket_top_gusset_thickness"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            -27.0
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d2_MFTRailCornerBracket__Bottom corner gusset"
+        "name": "d2_MFTRailCornerBracket__Bottom corner gusset",
+        "plane": "XY",
+        "offset": -27.0
       }
     },
     {
@@ -744,35 +638,20 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "d2_MFTRailCornerBracket_bottom_gusset_thickness",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "MFTRailCornerBracket"
-        ]
+        ],
+        "distance": "d2_MFTRailCornerBracket_bottom_gusset_thickness"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            -33.0
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d2_MFTRailCornerBracket__X rail support foot"
+        "name": "d2_MFTRailCornerBracket__X rail support foot",
+        "plane": "XY",
+        "offset": -33.0
       }
     },
     {
@@ -812,35 +691,20 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "d2_MFTRailCornerBracket_foot_thickness",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "MFTRailCornerBracket"
-        ]
+        ],
+        "distance": "d2_MFTRailCornerBracket_foot_thickness"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            -33.0
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d2_MFTRailCornerBracket__Y rail support foot"
+        "name": "d2_MFTRailCornerBracket__Y rail support foot",
+        "plane": "XY",
+        "offset": -33.0
       }
     },
     {
@@ -880,35 +744,20 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "d2_MFTRailCornerBracket_foot_thickness",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "MFTRailCornerBracket"
-        ]
+        ],
+        "distance": "d2_MFTRailCornerBracket_foot_thickness"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            -33.0
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d2_MFTRailCornerBracket__Rounded outside corner foot"
+        "name": "d2_MFTRailCornerBracket__Rounded outside corner foot",
+        "plane": "XY",
+        "offset": -33.0
       }
     },
     {
@@ -917,11 +766,11 @@
         "points": [
           [
             -18.0,
-            0.0
+            0
           ],
           [
-            0.0,
-            0.0
+            0,
+            0
           ]
         ],
         "connect": true
@@ -932,11 +781,11 @@
       "params": {
         "points": [
           [
-            0.0,
-            0.0
+            0,
+            0
           ],
           [
-            0.0,
+            0,
             -18.0
           ]
         ],
@@ -947,16 +796,16 @@
       "command": "sketch.arc.center_point",
       "params": {
         "center": [
-          0.0,
-          0.0
+          0,
+          0
         ],
         "start": [
-          0.0,
+          0,
           -18.0
         ],
         "end": [
           -18.0,
-          0.0
+          0
         ],
         "clockwise": true,
         "connect": true
@@ -969,12 +818,12 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "d2_MFTRailCornerBracket_foot_thickness",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "MFTRailCornerBracket"
-        ]
+        ],
+        "distance": "d2_MFTRailCornerBracket_foot_thickness"
       }
     },
     {
@@ -1116,24 +965,9 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            -26.8
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d3_MFTRailCornerInsert__Omtrek PETG-hoekkap"
+        "name": "d3_MFTRailCornerInsert__Omtrek PETG-hoekkap",
+        "plane": "XY",
+        "offset": -26.8
       }
     },
     {
@@ -1142,11 +976,11 @@
         "points": [
           [
             -18.0,
-            0.0
+            0
           ],
           [
             -4.525483399593905,
-            0.0
+            0
           ]
         ],
         "connect": true
@@ -1158,7 +992,7 @@
         "points": [
           [
             -4.525483399593905,
-            0.0
+            0
           ],
           [
             -3.1112698372208096,
@@ -1228,7 +1062,7 @@
             -3.1112698372208096
           ],
           [
-            0.0,
+            0,
             -4.525483399593905
           ]
         ],
@@ -1240,11 +1074,11 @@
       "params": {
         "points": [
           [
-            0.0,
+            0,
             -4.525483399593905
           ],
           [
-            0.0,
+            0,
             -18.0
           ]
         ],
@@ -1255,16 +1089,16 @@
       "command": "sketch.arc.center_point",
       "params": {
         "center": [
-          0.0,
-          0.0
+          0,
+          0
         ],
         "start": [
-          0.0,
+          0,
           -18.0
         ],
         "end": [
           -18.0,
-          0.0
+          0
         ],
         "clockwise": true,
         "connect": true
@@ -1277,32 +1111,17 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 26.6,
         "direction": "positive",
-        "body_name": "MFTRailCornerInsert"
+        "body_name": "MFTRailCornerInsert",
+        "distance": 26.6
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            -22.25
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d3_MFTRailCornerInsert__PETG-klemlip Y"
+        "name": "d3_MFTRailCornerInsert__PETG-klemlip Y",
+        "plane": "XY",
+        "offset": -22.25
       }
     },
     {
@@ -1392,35 +1211,20 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 17.5,
         "direction": "positive",
         "operation": "join",
         "targets": [
           "MFTRailCornerInsert"
-        ]
+        ],
+        "distance": 17.5
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            -22.25
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d3_MFTRailCornerInsert__PETG-klemlip X"
+        "name": "d3_MFTRailCornerInsert__PETG-klemlip X",
+        "plane": "XY",
+        "offset": -22.25
       }
     },
     {
@@ -1510,35 +1314,20 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 17.5,
         "direction": "positive",
         "operation": "join",
         "targets": [
           "MFTRailCornerInsert"
-        ]
+        ],
+        "distance": 17.5
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            -19.5
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d3_MFTRailCornerInsert__Opstaande nokken in C-profielen"
+        "name": "d3_MFTRailCornerInsert__Opstaande nokken in C-profielen",
+        "plane": "XY",
+        "offset": -19.5
       }
     },
     {
@@ -1628,35 +1417,20 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 12.0,
         "direction": "positive",
         "operation": "join",
         "targets": [
           "MFTRailCornerInsert"
-        ]
+        ],
+        "distance": 12.0
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            -19.5
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d3_MFTRailCornerInsert__Opstaande nok X in C-profiel"
+        "name": "d3_MFTRailCornerInsert__Opstaande nok X in C-profiel",
+        "plane": "XY",
+        "offset": -19.5
       }
     },
     {
@@ -1746,12 +1520,12 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 12.0,
         "direction": "positive",
         "operation": "join",
         "targets": [
           "MFTRailCornerInsert"
-        ]
+        ],
+        "distance": 12.0
       }
     },
     {

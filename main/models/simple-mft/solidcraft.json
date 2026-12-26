@@ -112,8 +112,8 @@
       "command": "sketch.circle.center",
       "params": {
         "center": [
-          "(hole_pitch * -4)",
-          "(hole_pitch * -3)"
+          "hole_pitch * -4",
+          "hole_pitch * -3"
         ],
         "diameter": "hole_diameter"
       },
@@ -152,13 +152,13 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "SimpleMFT"
         ],
         "name": "Dog holes",
         "through_all": true,
-        "direction": "negative",
         "profiles": [
           {
             "point": [
@@ -634,18 +634,20 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "SimpleMFT"
         ],
         "name": "Clamp slots",
-        "through_all": true,
-        "direction": "negative"
+        "through_all": true
       }
     },
     {
       "command": "solid.chamfer",
       "params": {
+        "body": "SimpleMFT",
+        "distance": "corner_chamfer",
         "edges": [
           [
             -402.5,
@@ -667,9 +669,7 @@
             277.5,
             9.0
           ]
-        ],
-        "distance": "corner_chamfer",
-        "body": "SimpleMFT"
+        ]
       }
     },
     {

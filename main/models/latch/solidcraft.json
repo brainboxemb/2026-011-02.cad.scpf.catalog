@@ -73,8 +73,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XY",
-        "name": "d1_LatchMountingFoot__Mounting foot blank"
+        "name": "d1_LatchMountingFoot__Mounting foot blank",
+        "plane": "XY"
       }
     },
     {
@@ -541,18 +541,18 @@
           [
             40.0,
             8.25,
-            0
+            0.0
           ],
           [
             51.0,
             8.25,
-            0
+            0.0
           ]
         ],
         "fixed": [
           29.5,
-          0,
-          0
+          0.0,
+          0.0
         ]
       }
     },
@@ -567,18 +567,18 @@
           [
             51.0,
             -8.25,
-            0
+            0.0
           ],
           [
             40.0,
             -8.25,
-            0
+            0.0
           ]
         ],
         "fixed": [
           29.5,
-          0,
-          0
+          0.0,
+          0.0
         ]
       }
     },
@@ -608,8 +608,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_LatchMountingFoot__Front hinge tab trim",
+        "plane": "XZ",
         "offset": -7.0
       }
     },
@@ -719,12 +719,12 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 14,
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "LatchMountingFoot"
-        ]
+        ],
+        "distance": 14
       }
     },
     {
@@ -848,8 +848,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XY",
-        "name": "d2_LatchHandle__Operating handle blank"
+        "name": "d2_LatchHandle__Operating handle blank",
+        "plane": "XY"
       }
     },
     {
@@ -1220,18 +1220,18 @@
           [
             25.3,
             -5.75,
-            0
+            0.0
           ],
           [
             73.0,
             -5.75,
-            0
+            0.0
           ]
         ],
         "fixed": [
           36.5,
-          0,
-          0
+          0.0,
+          0.0
         ]
       }
     },
@@ -1246,26 +1246,26 @@
           [
             73.0,
             5.75,
-            0
+            0.0
           ],
           [
             25.3,
             5.75,
-            0
+            0.0
           ]
         ],
         "fixed": [
           36.5,
-          0,
-          0
+          0.0,
+          0.0
         ]
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XY",
-        "name": "d2_LatchHandle__Locking lip opening"
+        "name": "d2_LatchHandle__Locking lip opening",
+        "plane": "XY"
       }
     },
     {
@@ -1339,12 +1339,12 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": 2.0,
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "LatchHandle"
-        ]
+        ],
+        "distance": 2.0
       }
     },
     {
@@ -1417,8 +1417,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XY",
-        "name": "d3_LatchPullBail__Pull bail blank"
+        "name": "d3_LatchPullBail__Pull bail blank",
+        "plane": "XY"
       }
     },
     {
@@ -1617,18 +1617,18 @@
           [
             37.35211495915475,
             2.2,
-            0
+            0.0
           ],
           [
             37.35211495915475,
             11.5,
-            0
+            0.0
           ]
         ],
         "fixed": [
-          0,
+          0.0,
           4.0,
-          0
+          0.0
         ]
       }
     },
@@ -1643,18 +1643,18 @@
           [
             34.37743338823081,
             2.2,
-            0
+            0.0
           ],
           [
             34.37743338823081,
             11.5,
-            0
+            0.0
           ]
         ],
         "fixed": [
-          0,
+          0.0,
           4.0,
-          0
+          0.0
         ]
       }
     },
@@ -1669,18 +1669,18 @@
           [
             8.75,
             2.2,
-            0
+            0.0
           ],
           [
             8.75,
             7.1,
-            0
+            0.0
           ]
         ],
         "fixed": [
-          0,
+          0.0,
           4.0,
-          0
+          0.0
         ]
       }
     },
@@ -1695,18 +1695,18 @@
           [
             -37.35211495915475,
             11.5,
-            0
+            0.0
           ],
           [
             -37.35211495915475,
             2.2,
-            0
+            0.0
           ]
         ],
         "fixed": [
-          0,
+          0.0,
           4.0,
-          0
+          0.0
         ]
       }
     },
@@ -1721,18 +1721,18 @@
           [
             -34.37743338823081,
             11.5,
-            0
+            0.0
           ],
           [
             -34.37743338823081,
             2.2,
-            0
+            0.0
           ]
         ],
         "fixed": [
-          0,
+          0.0,
           4.0,
-          0
+          0.0
         ]
       }
     },
@@ -1747,18 +1747,18 @@
           [
             -8.75,
             7.1,
-            0
+            0.0
           ],
           [
             -8.75,
             2.2,
-            0
+            0.0
           ]
         ],
         "fixed": [
-          0,
+          0.0,
           4.0,
-          0
+          0.0
         ]
       }
     },
@@ -1790,8 +1790,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XY",
-        "name": "d4_LatchBailRivetLeft__Left bail rivet profile"
+        "name": "d4_LatchBailRivetLeft__Left bail rivet profile",
+        "plane": "XY"
       }
     },
     {
@@ -1799,7 +1799,7 @@
       "params": {
         "points": [
           [
-            0.0,
+            0,
             -6.25
           ],
           [
@@ -1931,7 +1931,7 @@
             -11.12
           ],
           [
-            0.0,
+            0,
             -11.12
           ]
         ],
@@ -1943,11 +1943,11 @@
       "params": {
         "points": [
           [
-            0.0,
+            0,
             -11.12
           ],
           [
-            0.0,
+            0,
             -6.25
           ]
         ],
@@ -1995,8 +1995,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XY",
-        "name": "d5_LatchBailRivetRight__Right bail rivet profile"
+        "name": "d5_LatchBailRivetRight__Right bail rivet profile",
+        "plane": "XY"
       }
     },
     {
@@ -2004,7 +2004,7 @@
       "params": {
         "points": [
           [
-            0.0,
+            0,
             6.25
           ],
           [
@@ -2136,7 +2136,7 @@
             11.12
           ],
           [
-            0.0,
+            0,
             11.12
           ]
         ],
@@ -2148,11 +2148,11 @@
       "params": {
         "points": [
           [
-            0.0,
+            0,
             11.12
           ],
           [
-            0.0,
+            0,
             6.25
           ]
         ],
@@ -2298,8 +2298,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
-        "name": "d7_LatchLockingLip__Locking lip contour"
+        "name": "d7_LatchLockingLip__Locking lip contour",
+        "plane": "XZ"
       }
     },
     {
@@ -2315,10 +2315,10 @@
             -2.0
           ]
         ],
+        "connect": true,
         "ids": [
           "l1"
-        ],
-        "connect": true
+        ]
       },
       "bind": {
         "$d7_LatchLockingLip_contour_curves_1": "curves"
@@ -2354,10 +2354,10 @@
             -16.3
           ]
         ],
+        "connect": true,
         "ids": [
           "l2"
-        ],
-        "connect": true
+        ]
       },
       "bind": {
         "$d7_LatchLockingLip_contour_curves_3": {
@@ -2451,8 +2451,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
-        "name": "d8_LatchLockingLipRivet__Locking lip rivet profile"
+        "name": "d8_LatchLockingLipRivet__Locking lip rivet profile",
+        "plane": "XZ"
       }
     },
     {
@@ -2460,12 +2460,12 @@
       "params": {
         "points": [
           [
-            0.0,
-            0.0
+            0,
+            0
           ],
           [
             1.95,
-            0.0
+            0
           ]
         ],
         "connect": true
@@ -2477,7 +2477,7 @@
         "points": [
           [
             1.95,
-            0.0
+            0
           ],
           [
             1.95,
@@ -2576,7 +2576,7 @@
             -3.24
           ],
           [
-            0.0,
+            0,
             -3.24
           ]
         ],
@@ -2588,12 +2588,12 @@
       "params": {
         "points": [
           [
-            0.0,
+            0,
             -3.24
           ],
           [
-            0.0,
-            0.0
+            0,
+            0
           ]
         ],
         "connect": true

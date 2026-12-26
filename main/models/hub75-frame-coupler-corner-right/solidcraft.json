@@ -47,8 +47,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCornerRight__corner_right base profile",
+        "plane": "XZ",
         "offset": "-(mid_size - (mid_size) + 14.5 mm)"
       }
     },
@@ -467,16 +467,16 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "mid_base",
         "direction": "negative",
-        "body_name": "Hub75FrameCouplerCornerRight"
+        "body_name": "Hub75FrameCouplerCornerRight",
+        "distance": "mid_base"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCornerRight__corner_right guide stock",
+        "plane": "XZ",
         "offset": "-(mid_size - (mid_size) + 14.5 mm)"
       }
     },
@@ -895,12 +895,12 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "mid_guide",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "Hub75FrameCouplerCornerRight"
-        ]
+        ],
+        "distance": "mid_guide"
       }
     },
     {
@@ -991,8 +991,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCornerRight__corner_right rail relief slice 1",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 0)"
       }
     },
@@ -1117,19 +1117,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerCornerRight"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCornerRight__corner_right rail relief slice 2",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 1)"
       }
     },
@@ -1254,19 +1254,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerCornerRight"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCornerRight__corner_right rail relief slice 3",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 2)"
       }
     },
@@ -1391,19 +1391,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerCornerRight"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCornerRight__corner_right rail relief slice 4",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 3)"
       }
     },
@@ -1528,19 +1528,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerCornerRight"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCornerRight__corner_right rail relief slice 5",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 4)"
       }
     },
@@ -1665,19 +1665,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerCornerRight"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCornerRight__corner_right rail relief slice 6",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 5)"
       }
     },
@@ -1802,19 +1802,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerCornerRight"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCornerRight__corner_right rail relief slice 7",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 6)"
       }
     },
@@ -1939,19 +1939,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerCornerRight"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCornerRight__corner_right rail relief slice 8",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 7)"
       }
     },
@@ -2076,19 +2076,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerCornerRight"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCornerRight__corner_right rail relief slice 9",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 8)"
       }
     },
@@ -2213,19 +2213,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerCornerRight"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCornerRight__corner_right rail relief slice 10",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 9)"
       }
     },
@@ -2350,19 +2350,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerCornerRight"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCornerRight__corner_right rail relief slice 11",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 10)"
       }
     },
@@ -2487,19 +2487,19 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerCornerRight"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
         "name": "d1_Hub75FrameCouplerCornerRight__corner_right rail relief slice 12",
+        "plane": "XZ",
         "offset": "(-(mid_size - (mid_size) + 14.5 mm)) + (((mid_guide + 0.05 mm) / 12) * 11)"
       }
     },
@@ -2624,12 +2624,12 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm",
         "direction": "positive",
         "operation": "cut",
         "targets": [
           "Hub75FrameCouplerCornerRight"
-        ]
+        ],
+        "distance": "(mid_guide + 0.05 mm) / 12 + 0.01 mm"
       }
     },
     {
@@ -2686,8 +2686,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XY",
         "name": "d1_Hub75FrameCouplerCornerRight__Panel-pin pass-through section",
+        "plane": "XY",
         "offset": "(-(mid_size - (mid_size) + 8 mm)) - 42 mm"
       }
     },
@@ -2851,21 +2851,21 @@
       }
     },
     {
-      "command": "timeline.suppress",
-      "params": {
-        "features": [
-          "$d1_Hub75FrameCouplerCornerRight_feature_panel_pin_pass_through_name"
-        ],
-        "suppressed": true
-      }
-    },
-    {
       "command": "appearance.assign",
       "params": {
         "bodies": [
           "Hub75FrameCouplerCornerRight"
         ],
         "color": "#B80D0A"
+      }
+    },
+    {
+      "command": "timeline.suppress",
+      "params": {
+        "features": [
+          "$d1_Hub75FrameCouplerCornerRight_feature_panel_pin_pass_through_name"
+        ],
+        "suppressed": true
       }
     },
     {

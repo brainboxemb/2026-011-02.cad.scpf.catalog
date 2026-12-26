@@ -2,11 +2,32 @@
   "font": "",
   "font_fallbacks": [],
   "font_note": null,
-  "id": "25p50er1kpxj9",
+  "id": "fp8wv7rk0nb0h",
   "language": "en",
+  "length_format": "decimal",
   "line_group": "0.5",
   "name": "Wall Hook Drawing",
   "parts_lists": [],
+  "placed_symbols": [],
+  "profile": {
+    "angle_decimals": 2,
+    "edition": "ISO 129-1:2018",
+    "id": "iso_decimal_point",
+    "length_decimals": 2,
+    "name": "ISO, decimal point",
+    "number": {
+      "groups": false,
+      "leading_zero": true,
+      "marker": "point",
+      "ties": "half_even",
+      "trailing_zeros": true
+    },
+    "repeat": "times",
+    "tolerance_decimals": 2,
+    "version": 1
+  },
+  "profile_differs_from_library": null,
+  "profile_note": null,
   "projection": "third",
   "properties": {
     "description": "Wall Hook technical drawing",
@@ -26,7 +47,7 @@
         "designer": "brainboxemb",
         "hidden": true,
         "revision": "A",
-        "row": "7pghaq7k4jx41"
+        "row": "9n2c3zp9n0vmy"
       }
     ],
     "tags": []
@@ -35,27 +56,36 @@
     {
       "documents": {
         "component": 1,
-        "source": "615neksatxn1e"
+        "source": "4h7jkf51kvwbg"
       },
       "dpi": 300.0,
       "excluded": {
         "count": false,
         "print": false
       },
-      "id": "5cfgkrja5m1af",
+      "filing_margin": false,
+      "id": "892vc4p5s2tqm",
       "images": [],
       "line_group": null,
+      "margins": {
+        "bottom_mm": 10.0,
+        "left_mm": 10.0,
+        "right_mm": 10.0,
+        "top_mm": 10.0
+      },
       "name": "Sheet 1",
       "notes": [
-        "1v9t02ggsj8wy"
+        "2je7en1ajh0ja"
       ],
       "orientation": "landscape",
       "revision_tags": [],
+      "scale": null,
       "size_mm": [
         297.0,
         210.0
       ],
       "tables": [],
+      "terminator": null,
       "title_block": {
         "cell_line_mm": 0.35,
         "cells": [
@@ -583,7 +613,7 @@
             },
             "label": {
               "cap_mm": 2.5,
-              "text": "Language"
+              "text": "Lang."
             },
             "name": "language",
             "rect_mm": [
@@ -632,11 +662,47 @@
           {
             "kind": {
               "text": {
+                "align": "centre",
+                "cap_mm": 3.5,
+                "content": [
+                  {
+                    "field": {
+                      "format": {
+                        "decimals": null,
+                        "unit": null
+                      },
+                      "key": "units",
+                      "source": "drawing"
+                    }
+                  }
+                ],
+                "fit": {
+                  "max_chars": 8,
+                  "wide_max_chars": null,
+                  "wrap": false
+                }
+              }
+            },
+            "label": {
+              "cap_mm": 2.5,
+              "text": "Dimensions in"
+            },
+            "name": "units",
+            "rect_mm": [
+              -48.0,
+              49.0,
+              -22.0,
+              61.0
+            ]
+          },
+          {
+            "kind": {
+              "text": {
                 "align": "left",
                 "cap_mm": 3.5,
                 "content": [],
                 "fit": {
-                  "max_chars": 28,
+                  "max_chars": 11,
                   "wide_max_chars": null,
                   "wrap": false
                 }
@@ -648,7 +714,7 @@
             },
             "name": "department",
             "rect_mm": [
-              -48.0,
+              -22.0,
               49.0,
               0.0,
               61.0
@@ -731,6 +797,10 @@
           "text": "A"
         },
         {
+          "name": "units",
+          "text": "mm"
+        },
+        {
           "name": "department",
           "text": ""
         }
@@ -744,21 +814,13 @@
       "views": [
         {
           "balloons": [],
-          "dimensions": [],
-          "id": "00hy0gcmgx354",
-          "kind": "base",
-          "label": "Iso front right",
-          "notes": []
-        },
-        {
-          "balloons": [],
           "dimensions": [
-            "06g9q62wz3fc9",
-            "0zvejwhh9bmsp",
-            "5y6fqjr1dxmx0",
-            "8a9t80v0xxkb3"
+            "9yhxgwf6yh6gk",
+            "akw9fh7dqcfaf",
+            "bscgxwpxmk3c3",
+            "d68k5s705gq94"
           ],
-          "id": "f5h6neabnaxx8",
+          "id": "a67e9d9tqv9j8",
           "kind": "base",
           "label": "Front",
           "notes": []
@@ -766,34 +828,46 @@
         {
           "balloons": [],
           "dimensions": [],
-          "id": "02x9q1pgqkb22",
+          "id": "5t3y6cgkr6ezj",
           "kind": "projected",
           "label": "Right of Front",
           "notes": [],
-          "parent": "f5h6neabnaxx8",
+          "parent": "a67e9d9tqv9j8",
           "side": "right"
         },
         {
           "balloons": [],
           "dimensions": [
-            "1q8zbewzhhrv3"
+            "bpqtfcawxw0da"
           ],
-          "id": "9ma9101cqq99c",
+          "id": "b995ahmy13t2q",
           "kind": "projected",
           "label": "Above Front",
           "notes": [],
-          "parent": "f5h6neabnaxx8",
+          "parent": "a67e9d9tqv9j8",
           "side": "above"
+        },
+        {
+          "balloons": [],
+          "dimensions": [],
+          "id": "etmd9smz329ch",
+          "kind": "pictorial",
+          "label": "Pictorial above right of Front",
+          "notes": [],
+          "parent": "a67e9d9tqv9j8",
+          "side": "above_right"
         }
       ]
     }
   ],
   "sources": [
     {
-      "id": "615neksatxn1e"
+      "id": "4h7jkf51kvwbg"
     }
   ],
   "symbols": [],
+  "tangent_edges": "hide",
+  "text_height": 3.5,
   "units": "follow_model",
   "updates": "automatic",
   "view_letters": {
