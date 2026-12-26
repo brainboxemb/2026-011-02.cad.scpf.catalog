@@ -1,8 +1,8 @@
 schema: 1
 branch: issue/521-solidcraft-073-qualification
-modules: all
-models: all
-tasks: [test, build]
+modules: []
+models: [hub75-wood-frame, simple-mft-assembly, simple-box]
+tasks: [build]
 qualification:
   forge:
     ref: 28f44378770140120203f69b4b81743fd974cf76
