@@ -1,5 +1,8 @@
 schema: 1
-branch: issue/525-mounting-rail-fixed-point
-modules: []
-models: [mounting-rail-m8, simple-mft-assembly]
+branch: issue/521-solidcraft-073-full
+modules: all
+models: all
 tasks: [test, build]
+qualification:
+  forge:
+    ref: 28f44378770140120203f69b4b81743fd974cf76
