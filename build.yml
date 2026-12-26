@@ -1,5 +1,8 @@
 schema: 1
-branch: issue/525-mounting-rail-fixed-point
-modules: []
-models: [mounting-rail-m8, simple-mft-assembly]
+branch: issue/521-runtime-0315-adoption
+modules: all
+models: all
 tasks: [test, build]
+qualification:
+  forge:
+    ref: 502ab6387768cafcbcad1916dc7bd2bcbae9fff5
