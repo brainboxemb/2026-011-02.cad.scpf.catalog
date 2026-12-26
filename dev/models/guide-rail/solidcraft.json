@@ -11,8 +11,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
-        "name": "Guide rail profile - festool"
+        "name": "Guide rail profile - festool",
+        "plane": "XZ"
       }
     },
     {
@@ -20,12 +20,12 @@
       "params": {
         "points": [
           [
-            0.0,
-            -0.0
+            0,
+            0
           ],
           [
             16.052,
-            -0.0
+            0
           ],
           [
             16.052,
@@ -37,11 +37,11 @@
           ],
           [
             48.207,
-            -0.0
+            0
           ],
           [
             51.969,
-            -0.0
+            0
           ],
           [
             51.969,
@@ -69,11 +69,11 @@
           ],
           [
             60.397,
-            -0.0
+            0
           ],
           [
             64.159,
-            -0.0
+            0
           ],
           [
             64.159,
@@ -252,7 +252,7 @@
             -10.5
           ],
           [
-            0.0,
+            0,
             -10.5
           ]
         ],
@@ -327,9 +327,9 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "length",
         "direction": "symmetric",
-        "body_name": "GuideRail"
+        "body_name": "GuideRail",
+        "distance": "length"
       }
     },
     {

@@ -180,24 +180,9 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            -33.0,
-            0.0
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            0.0,
-            1.0
-          ]
-        },
-        "name": "Pi ports"
+        "name": "Pi ports",
+        "plane": "XZ",
+        "offset": "-((board_d + 10 mm) / 2)"
       }
     },
     {
@@ -246,36 +231,21 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "PlasticEnclosurePi"
         ],
         "name": "Pi ports",
-        "distance": "wall",
-        "direction": "negative"
+        "distance": "wall"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            47.5,
-            0.0,
-            0.0
-          ],
-          "x_dir": [
-            0.0,
-            1.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            0.0,
-            1.0
-          ]
-        },
-        "name": "USB and Ethernet"
+        "name": "USB and Ethernet",
+        "plane": "YZ",
+        "offset": "(board_w + 10 mm) / 2"
       }
     },
     {
@@ -298,36 +268,21 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "PlasticEnclosurePi"
         ],
         "name": "USB and Ethernet",
-        "distance": "wall",
-        "direction": "negative"
+        "distance": "wall"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            2.0
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "Floor vents"
+        "name": "Floor vents",
+        "plane": "XY",
+        "offset": "wall"
       }
     },
     {
@@ -402,36 +357,21 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "PlasticEnclosurePi"
         ],
         "name": "Floor vents",
-        "distance": "wall",
-        "direction": "negative"
+        "distance": "wall"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            2.0
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "Pi 4 engraving"
+        "name": "Pi 4 engraving",
+        "plane": "XY",
+        "offset": "wall"
       }
     },
     {
@@ -453,13 +393,13 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "PlasticEnclosurePi"
         ],
         "name": "Pi 4 engraving",
-        "distance": 0.6,
-        "direction": "negative"
+        "distance": 0.6
       }
     },
     {
@@ -467,7 +407,7 @@
       "params": {
         "name": "PETG",
         "density_g_cm3": 1.27,
-        "color": "#2a8696"
+        "color": "#2A8696"
       }
     },
     {

@@ -118,12 +118,12 @@
         "length": "arm_length",
         "width": "wall_thickness",
         "height": "foot_thickness + 27 mm",
-        "operation": "new",
         "corner": [
           "(arm_length / 2) + (-(arm_length / 2))",
           0,
           "-(foot_thickness + 27 mm)"
         ],
+        "operation": "new",
         "body_name": "MFTRailCornerBracket"
       }
     },
@@ -133,12 +133,12 @@
         "length": "wall_thickness",
         "width": "arm_length",
         "height": "foot_thickness + 27 mm",
-        "operation": "join",
         "corner": [
           0,
           "(arm_length / 2) + (-(arm_length / 2))",
           "-(foot_thickness + 27 mm)"
         ],
+        "operation": "join",
         "targets": [
           "MFTRailCornerBracket"
         ]
@@ -147,24 +147,9 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            -5.0
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "Top MFT gusset"
+        "name": "Top MFT gusset",
+        "plane": "XY",
+        "offset": "-(top_gusset_thickness)"
       }
     },
     {
@@ -199,35 +184,20 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "top_gusset_thickness",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "MFTRailCornerBracket"
-        ]
+        ],
+        "distance": "top_gusset_thickness"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            -27.0
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "Bottom corner gusset"
+        "name": "Bottom corner gusset",
+        "plane": "XY",
+        "offset": -27.0
       }
     },
     {
@@ -262,35 +232,20 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "bottom_gusset_thickness",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "MFTRailCornerBracket"
-        ]
+        ],
+        "distance": "bottom_gusset_thickness"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            -33.0
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "X rail support foot"
+        "name": "X rail support foot",
+        "plane": "XY",
+        "offset": -33.0
       }
     },
     {
@@ -330,35 +285,20 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "foot_thickness",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "MFTRailCornerBracket"
-        ]
+        ],
+        "distance": "foot_thickness"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            -33.0
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "Y rail support foot"
+        "name": "Y rail support foot",
+        "plane": "XY",
+        "offset": -33.0
       }
     },
     {
@@ -398,35 +338,20 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "foot_thickness",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "MFTRailCornerBracket"
-        ]
+        ],
+        "distance": "foot_thickness"
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            -33.0
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "Rounded outside corner foot"
+        "name": "Rounded outside corner foot",
+        "plane": "XY",
+        "offset": -33.0
       }
     },
     {
@@ -435,11 +360,11 @@
         "points": [
           [
             -18.0,
-            0.0
+            0
           ],
           [
-            0.0,
-            0.0
+            0,
+            0
           ]
         ],
         "connect": true
@@ -450,11 +375,11 @@
       "params": {
         "points": [
           [
-            0.0,
-            0.0
+            0,
+            0
           ],
           [
-            0.0,
+            0,
             -18.0
           ]
         ],
@@ -465,16 +390,16 @@
       "command": "sketch.arc.center_point",
       "params": {
         "center": [
-          0.0,
-          0.0
+          0,
+          0
         ],
         "start": [
-          0.0,
+          0,
           -18.0
         ],
         "end": [
           -18.0,
-          0.0
+          0
         ],
         "clockwise": true,
         "connect": true
@@ -487,12 +412,12 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "foot_thickness",
         "direction": "positive",
         "operation": "join",
         "targets": [
           "MFTRailCornerBracket"
-        ]
+        ],
+        "distance": "foot_thickness"
       }
     },
     {

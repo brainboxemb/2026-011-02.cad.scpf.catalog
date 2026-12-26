@@ -2,11 +2,32 @@
   "font": "",
   "font_fallbacks": [],
   "font_note": null,
-  "id": "cw3mtxqyqszxm",
+  "id": "5gsq8y0g5tps3",
   "language": "en",
+  "length_format": "decimal",
   "line_group": "0.5",
   "name": "SamplePlate",
   "parts_lists": [],
+  "placed_symbols": [],
+  "profile": {
+    "angle_decimals": 2,
+    "edition": "ISO 129-1:2018",
+    "id": "iso_decimal_point",
+    "length_decimals": 2,
+    "name": "ISO, decimal point",
+    "number": {
+      "groups": false,
+      "leading_zero": true,
+      "marker": "point",
+      "ties": "half_even",
+      "trailing_zeros": true
+    },
+    "repeat": "times",
+    "tolerance_decimals": 2,
+    "version": 1
+  },
+  "profile_differs_from_library": null,
+  "profile_note": null,
   "projection": "third",
   "properties": {},
   "revisions": {
@@ -22,25 +43,34 @@
     {
       "documents": {
         "component": 1,
-        "source": "dreb99r9j571v"
+        "source": "2356amzg30spe"
       },
       "dpi": 300.0,
       "excluded": {
         "count": false,
         "print": false
       },
-      "id": "8awb48pfha5yp",
+      "filing_margin": false,
+      "id": "96t05fycwgvy7",
       "images": [],
       "line_group": null,
+      "margins": {
+        "bottom_mm": 10.0,
+        "left_mm": 10.0,
+        "right_mm": 10.0,
+        "top_mm": 10.0
+      },
       "name": "Sheet 1",
       "notes": [],
       "orientation": "landscape",
       "revision_tags": [],
+      "scale": null,
       "size_mm": [
         297.0,
         210.0
       ],
       "tables": [],
+      "terminator": null,
       "title_block": {
         "cell_line_mm": 0.35,
         "cells": [
@@ -568,7 +598,7 @@
             },
             "label": {
               "cap_mm": 2.5,
-              "text": "Language"
+              "text": "Lang."
             },
             "name": "language",
             "rect_mm": [
@@ -617,11 +647,47 @@
           {
             "kind": {
               "text": {
+                "align": "centre",
+                "cap_mm": 3.5,
+                "content": [
+                  {
+                    "field": {
+                      "format": {
+                        "decimals": null,
+                        "unit": null
+                      },
+                      "key": "units",
+                      "source": "drawing"
+                    }
+                  }
+                ],
+                "fit": {
+                  "max_chars": 8,
+                  "wide_max_chars": null,
+                  "wrap": false
+                }
+              }
+            },
+            "label": {
+              "cap_mm": 2.5,
+              "text": "Dimensions in"
+            },
+            "name": "units",
+            "rect_mm": [
+              -48.0,
+              49.0,
+              -22.0,
+              61.0
+            ]
+          },
+          {
+            "kind": {
+              "text": {
                 "align": "left",
                 "cap_mm": 3.5,
                 "content": [],
                 "fit": {
-                  "max_chars": 28,
+                  "max_chars": 11,
                   "wide_max_chars": null,
                   "wrap": false
                 }
@@ -633,7 +699,7 @@
             },
             "name": "department",
             "rect_mm": [
-              -48.0,
+              -22.0,
               49.0,
               0.0,
               61.0
@@ -694,7 +760,7 @@
         },
         {
           "name": "scale",
-          "text": "1:1"
+          "text": "1:2"
         },
         {
           "name": "document_type",
@@ -714,6 +780,10 @@
           "text": ""
         },
         {
+          "name": "units",
+          "text": "mm"
+        },
+        {
           "name": "department",
           "text": ""
         }
@@ -726,7 +796,7 @@
         {
           "balloons": [],
           "dimensions": [],
-          "id": "3wda8e8htv0qb",
+          "id": "8zfa0bayegt4x",
           "kind": "base",
           "label": "Front",
           "notes": []
@@ -734,40 +804,44 @@
         {
           "balloons": [],
           "dimensions": [],
-          "id": "26vxyxmdrct68",
-          "kind": "projected",
-          "label": "Right of Front",
-          "notes": [],
-          "parent": "3wda8e8htv0qb",
-          "side": "right"
-        },
-        {
-          "balloons": [],
-          "dimensions": [],
-          "id": "demdvvv6vyayh",
+          "id": "09zs3w71r8pce",
           "kind": "projected",
           "label": "Above Front",
           "notes": [],
-          "parent": "3wda8e8htv0qb",
+          "parent": "8zfa0bayegt4x",
           "side": "above"
         },
         {
           "balloons": [],
           "dimensions": [],
-          "id": "fsn1hwr2dg0p2",
-          "kind": "base",
-          "label": "Iso front right",
-          "notes": []
+          "id": "ajnwtw7a7g5fw",
+          "kind": "pictorial",
+          "label": "Pictorial above right of Front",
+          "notes": [],
+          "parent": "8zfa0bayegt4x",
+          "side": "above_right"
+        },
+        {
+          "balloons": [],
+          "dimensions": [],
+          "id": "fs0r336ahn0xb",
+          "kind": "projected",
+          "label": "Right of Front",
+          "notes": [],
+          "parent": "8zfa0bayegt4x",
+          "side": "right"
         }
       ]
     }
   ],
   "sources": [
     {
-      "id": "dreb99r9j571v"
+      "id": "2356amzg30spe"
     }
   ],
   "symbols": [],
+  "tangent_edges": "hide",
+  "text_height": 3.5,
   "units": "follow_model",
   "updates": "automatic",
   "view_letters": {

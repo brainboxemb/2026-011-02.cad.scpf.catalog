@@ -122,8 +122,8 @@
       "command": "sketch.circle.center",
       "params": {
         "center": [
-          "(d1_SimpleMFT_hole_pitch * -4)",
-          "(d1_SimpleMFT_hole_pitch * -3)"
+          "d1_SimpleMFT_hole_pitch * -4",
+          "d1_SimpleMFT_hole_pitch * -3"
         ],
         "diameter": "d1_SimpleMFT_hole_diameter"
       },
@@ -162,13 +162,13 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "SimpleMFT"
         ],
         "name": "Dog holes",
         "through_all": true,
-        "direction": "negative",
         "profiles": [
           {
             "point": [
@@ -644,18 +644,20 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "SimpleMFT"
         ],
         "name": "Clamp slots",
-        "through_all": true,
-        "direction": "negative"
+        "through_all": true
       }
     },
     {
       "command": "solid.chamfer",
       "params": {
+        "body": "SimpleMFT",
+        "distance": "d1_SimpleMFT_corner_chamfer",
         "edges": [
           [
             -402.5,
@@ -677,9 +679,7 @@
             277.5,
             9.0
           ]
-        ],
-        "distance": "d1_SimpleMFT_corner_chamfer",
-        "body": "SimpleMFT"
+        ]
       }
     },
     {
@@ -781,8 +781,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": "XZ",
-        "name": "d3_GuideRail__Guide rail profile - festool"
+        "name": "d3_GuideRail__Guide rail profile - festool",
+        "plane": "XZ"
       }
     },
     {
@@ -790,12 +790,12 @@
       "params": {
         "points": [
           [
-            0.0,
-            -0.0
+            0,
+            0
           ],
           [
             16.052,
-            -0.0
+            0
           ],
           [
             16.052,
@@ -807,11 +807,11 @@
           ],
           [
             48.207,
-            -0.0
+            0
           ],
           [
             51.969,
-            -0.0
+            0
           ],
           [
             51.969,
@@ -839,11 +839,11 @@
           ],
           [
             60.397,
-            -0.0
+            0
           ],
           [
             64.159,
-            -0.0
+            0
           ],
           [
             64.159,
@@ -1022,7 +1022,7 @@
             -10.5
           ],
           [
-            0.0,
+            0,
             -10.5
           ]
         ],
@@ -1097,9 +1097,9 @@
     {
       "command": "solid.extrude",
       "params": {
-        "distance": "guide_rail_length",
         "direction": "symmetric",
-        "body_name": "GuideRail"
+        "body_name": "GuideRail",
+        "distance": "guide_rail_length"
       }
     },
     {
@@ -1172,24 +1172,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d4_MountingRailM8__Flat rail blank"
+        "name": "d4_MountingRailM8__Flat rail blank",
+        "plane": "XY"
       }
     },
     {
@@ -1238,31 +1222,16 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            1.25
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d4_MountingRailM8__Repeat round A"
+        "name": "d4_MountingRailM8__Repeat round A",
+        "plane": "XY",
+        "offset": 1.25
       }
     },
     {
       "command": "sketch.circle.center",
       "params": {
         "center": [
-          0.0,
+          0,
           12.5
         ],
         "diameter": 12.5
@@ -1275,36 +1244,21 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "MountingRailM8"
         ],
         "name": "Repeat round A",
-        "distance": 2.5,
-        "direction": "negative"
+        "distance": 2.5
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            1.25
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d4_MountingRailM8__Repeat horizontal slot"
+        "name": "d4_MountingRailM8__Repeat horizontal slot",
+        "plane": "XY",
+        "offset": 1.25
       }
     },
     {
@@ -1328,43 +1282,28 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "MountingRailM8"
         ],
         "name": "Repeat horizontal slot",
-        "distance": 2.5,
-        "direction": "negative"
+        "distance": 2.5
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            1.25
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d4_MountingRailM8__Repeat round B"
+        "name": "d4_MountingRailM8__Repeat round B",
+        "plane": "XY",
+        "offset": 1.25
       }
     },
     {
       "command": "sketch.circle.center",
       "params": {
         "center": [
-          0.0,
+          0,
           62.5
         ],
         "diameter": 12.5
@@ -1377,36 +1316,21 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "MountingRailM8"
         ],
         "name": "Repeat round B",
-        "distance": 2.5,
-        "direction": "negative"
+        "distance": 2.5
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            1.25
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d4_MountingRailM8__Repeat vertical slot"
+        "name": "d4_MountingRailM8__Repeat vertical slot",
+        "plane": "XY",
+        "offset": 1.25
       }
     },
     {
@@ -1430,13 +1354,13 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "MountingRailM8"
         ],
         "name": "Repeat vertical slot",
-        "distance": 2.5,
-        "direction": "negative"
+        "distance": 2.5
       }
     },
     {
@@ -1642,24 +1566,8 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d5_MountingRailM8_2__Flat rail blank"
+        "name": "d5_MountingRailM8_2__Flat rail blank",
+        "plane": "XY"
       }
     },
     {
@@ -1708,31 +1616,16 @@
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            1.25
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d5_MountingRailM8_2__Repeat round A"
+        "name": "d5_MountingRailM8_2__Repeat round A",
+        "plane": "XY",
+        "offset": 1.25
       }
     },
     {
       "command": "sketch.circle.center",
       "params": {
         "center": [
-          0.0,
+          0,
           12.5
         ],
         "diameter": 12.5
@@ -1745,36 +1638,21 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "MountingRailM8_2"
         ],
         "name": "Repeat round A",
-        "distance": 2.5,
-        "direction": "negative"
+        "distance": 2.5
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            1.25
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d5_MountingRailM8_2__Repeat horizontal slot"
+        "name": "d5_MountingRailM8_2__Repeat horizontal slot",
+        "plane": "XY",
+        "offset": 1.25
       }
     },
     {
@@ -1798,43 +1676,28 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "MountingRailM8_2"
         ],
         "name": "Repeat horizontal slot",
-        "distance": 2.5,
-        "direction": "negative"
+        "distance": 2.5
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            1.25
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d5_MountingRailM8_2__Repeat round B"
+        "name": "d5_MountingRailM8_2__Repeat round B",
+        "plane": "XY",
+        "offset": 1.25
       }
     },
     {
       "command": "sketch.circle.center",
       "params": {
         "center": [
-          0.0,
+          0,
           62.5
         ],
         "diameter": 12.5
@@ -1847,36 +1710,21 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "MountingRailM8_2"
         ],
         "name": "Repeat round B",
-        "distance": 2.5,
-        "direction": "negative"
+        "distance": 2.5
       }
     },
     {
       "command": "sketch.create",
       "params": {
-        "plane": {
-          "origin": [
-            0.0,
-            0.0,
-            1.25
-          ],
-          "x_dir": [
-            1.0,
-            0.0,
-            0.0
-          ],
-          "y_dir": [
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        "name": "d5_MountingRailM8_2__Repeat vertical slot"
+        "name": "d5_MountingRailM8_2__Repeat vertical slot",
+        "plane": "XY",
+        "offset": 1.25
       }
     },
     {
@@ -1900,13 +1748,13 @@
     {
       "command": "solid.extrude",
       "params": {
+        "direction": "negative",
         "operation": "cut",
         "targets": [
           "MountingRailM8_2"
         ],
         "name": "Repeat vertical slot",
-        "distance": 2.5,
-        "direction": "negative"
+        "distance": 2.5
       }
     },
     {

@@ -353,9 +353,9 @@
       "params": {
         "plane": {
           "origin": [
-            57.292893218813454,
-            12.707106781186548,
-            0.0
+            "(horizontal_arm_length - (side_edge_chamfer)) - 0.707107 mm",
+            "arm_width / 2 + 0.707107 mm",
+            0
           ],
           "x_dir": [
             0.7071067811865476,
@@ -416,9 +416,9 @@
       "params": {
         "plane": {
           "origin": [
-            57.292893218813454,
-            -12.707106781186548,
-            0.0
+            "(horizontal_arm_length - (side_edge_chamfer)) - 0.707107 mm",
+            "-(arm_width / 2 + 0.707107 mm)",
+            0
           ],
           "x_dir": [
             0.7071067811865476,
@@ -479,9 +479,9 @@
       "params": {
         "plane": {
           "origin": [
-            0.0,
-            9.292893218813452,
-            -60.707106781186546
+            0,
+            "((arm_width / 2) - (side_edge_chamfer)) - 0.707107 mm",
+            "(-(vertical_arm_length)) - 0.707107 mm"
           ],
           "x_dir": [
             0.0,
@@ -542,9 +542,9 @@
       "params": {
         "plane": {
           "origin": [
-            0.0,
-            -9.292893218813452,
-            -60.707106781186546
+            0,
+            "-(((arm_width / 2) - (side_edge_chamfer)) - 0.707107 mm)",
+            "(-(vertical_arm_length)) - 0.707107 mm"
           ],
           "x_dir": [
             0.0,
