@@ -5,4 +5,4 @@ models: all
 tasks: [test, build]
 qualification:
   forge:
-    ref: 502ab6387768cafcbcad1916dc7bd2bcbae9fff5
+    ref: a684310c026327663f3ccf9492376d0dbd56c9dc
