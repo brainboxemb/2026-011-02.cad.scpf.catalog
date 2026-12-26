@@ -55,7 +55,7 @@ Direct merge API calls, auto-merge and UI/manual merge fallback are forbidden.
 - `process: false` keeps a model owner discoverable and explicitly selectable
   on a matching work branch while excluding it from automatic/full permanent-lane
   model selection and automatic dependent expansion;
-- Forge v0.27.0 / SolidCraft 0.50.0 / runtime v0.3.8 is the released baseline;
+- Forge v0.30.4 / SolidCraft 0.73.0 / runtime v0.3.15 is the released baseline;
 - generated `build` branch contains `main/`, `dev/`, `exp/` and one
   rolling `test/` scope;
 - matching temporary `build.yml` opts into review publication with
