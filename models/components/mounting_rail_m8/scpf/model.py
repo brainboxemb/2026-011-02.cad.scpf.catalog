@@ -85,7 +85,6 @@ class MountingRailM8:
         with Sketch(
             name="Flat rail blank",
             plane="XY",
-            origin=(0, 0, back_inner_z),
         ) as blank:
             Polygon2D(
                 [
