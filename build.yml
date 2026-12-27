@@ -1,5 +1,8 @@
 schema: 1
-branch: issue/531-adopt-074
-modules: all
-models: all
+branch: issue/536-075-old-bracket
+modules: []
+models: [corner-bracket, hub75-display2, hub75-wood-frame]
 tasks: [test, build]
+qualification:
+  forge:
+    ref: cb833e13a99f3c80409f23f47911e682bca69bd3
