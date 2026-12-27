@@ -20,8 +20,8 @@ dependencies:
     repository: brainboxemb/lib.py.cad.scpf
     version: v0.30.4
   solidcraft:
-    image: ghcr.io/brainboxemb/cad-solidcraft:v0.3.15
-    version: 0.73.0
+    image: ghcr.io/brainboxemb/cad-solidcraft@sha256:c109453fc154a4e76ba456ead73c446ac8bcfd8cb2dce30884d77f5b019bde3a
+    version: 0.74.0
 
 roots:
   modules: modules
