@@ -3,6 +3,3 @@ branch: issue/531-074-old-rail
 modules: []
 models: [mounting-rail-m8, simple-mft-assembly]
 tasks: [test, build]
-qualification:
-  forge:
-    ref: 7da8bdfba08d1a7782ebb4f2e5209fe6d74f9bfa
