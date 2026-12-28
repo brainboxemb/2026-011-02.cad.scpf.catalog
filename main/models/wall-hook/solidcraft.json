@@ -443,6 +443,7 @@
           "source": "$drawing_1_source",
           "component": "$component_1"
         },
+        "title_block": "iso-7200",
         "title_block_overrides": {
           "title": "Wall Hook",
           "identification_number": "wall-hook"
