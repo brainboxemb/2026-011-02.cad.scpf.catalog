@@ -1,8 +1,10 @@
 {
+  "alternate_unit": null,
+  "dates": "iso",
   "font": "",
   "font_fallbacks": [],
   "font_note": null,
-  "id": "fnn8k21y36j9j",
+  "id": "br6nhfkseckyh",
   "language": "en",
   "length_format": "decimal",
   "line_group": "0.5",
@@ -47,7 +49,7 @@
         "designer": "brainboxemb",
         "hidden": true,
         "revision": "A",
-        "row": "efe2q1zany159"
+        "row": "bxbbvqr7428me"
       }
     ],
     "tags": []
@@ -56,7 +58,7 @@
     {
       "documents": {
         "component": 1,
-        "source": "47x6qhe5fn3rz"
+        "source": "dkhzee6d416nn"
       },
       "dpi": 300.0,
       "excluded": {
@@ -64,7 +66,11 @@
         "print": false
       },
       "filing_margin": false,
-      "id": "2gznc8e4yxrdb",
+      "gdt": {
+        "datums": [],
+        "frames": []
+      },
+      "id": "5af2emwdrhmm6",
       "images": [],
       "line_group": null,
       "margins": {
@@ -75,7 +81,7 @@
       },
       "name": "Sheet 1",
       "notes": [
-        "4wnanxd0m86dp"
+        "cw8g9vgjx7543"
       ],
       "orientation": "landscape",
       "revision_tags": [],
@@ -92,7 +98,7 @@
           {
             "kind": {
               "text": {
-                "align": "left",
+                "align": "start",
                 "cap_mm": 5.0,
                 "content": [
                   {
@@ -114,8 +120,11 @@
               }
             },
             "label": {
+              "align": "start",
               "cap_mm": 2.5,
-              "text": "Title"
+              "text": {
+                "message": "drawing.paper.cell.title"
+              }
             },
             "name": "title",
             "rect_mm": [
@@ -150,8 +159,11 @@
               }
             },
             "label": {
+              "align": "start",
               "cap_mm": 2.5,
-              "text": "Identification number"
+              "text": {
+                "message": "drawing.paper.cell.identification_number"
+              }
             },
             "name": "identification_number",
             "rect_mm": [
@@ -164,7 +176,7 @@
           {
             "kind": {
               "text": {
-                "align": "left",
+                "align": "start",
                 "cap_mm": 3.5,
                 "content": [
                   {
@@ -186,8 +198,11 @@
               }
             },
             "label": {
+              "align": "start",
               "cap_mm": 2.5,
-              "text": "Created by"
+              "text": {
+                "message": "drawing.paper.cell.created_by"
+              }
             },
             "name": "created_by",
             "rect_mm": [
@@ -200,7 +215,7 @@
           {
             "kind": {
               "text": {
-                "align": "left",
+                "align": "start",
                 "cap_mm": 3.5,
                 "content": [
                   {
@@ -222,8 +237,11 @@
               }
             },
             "label": {
+              "align": "start",
               "cap_mm": 2.5,
-              "text": "Approved by"
+              "text": {
+                "message": "drawing.paper.cell.approved_by"
+              }
             },
             "name": "approved_by",
             "rect_mm": [
@@ -258,8 +276,11 @@
               }
             },
             "label": {
+              "align": "start",
               "cap_mm": 2.5,
-              "text": "Date of issue"
+              "text": {
+                "message": "drawing.paper.cell.date_of_issue"
+              }
             },
             "name": "date_of_issue",
             "rect_mm": [
@@ -307,8 +328,11 @@
               }
             },
             "label": {
+              "align": "start",
               "cap_mm": 2.5,
-              "text": "Sheet"
+              "text": {
+                "message": "drawing.paper.cell.sheet"
+              }
             },
             "name": "sheet",
             "rect_mm": [
@@ -321,7 +345,7 @@
           {
             "kind": {
               "text": {
-                "align": "left",
+                "align": "start",
                 "cap_mm": 3.5,
                 "content": [
                   {
@@ -343,8 +367,11 @@
               }
             },
             "label": {
+              "align": "start",
               "cap_mm": 2.5,
-              "text": "Material"
+              "text": {
+                "message": "drawing.paper.cell.material"
+              }
             },
             "name": "material",
             "rect_mm": [
@@ -357,7 +384,7 @@
           {
             "kind": {
               "text": {
-                "align": "left",
+                "align": "start",
                 "cap_mm": 3.5,
                 "content": [
                   {
@@ -379,8 +406,11 @@
               }
             },
             "label": {
+              "align": "start",
               "cap_mm": 2.5,
-              "text": "Finish"
+              "text": {
+                "message": "drawing.paper.cell.finish"
+              }
             },
             "name": "finish",
             "rect_mm": [
@@ -415,8 +445,11 @@
               }
             },
             "label": {
+              "align": "start",
               "cap_mm": 2.5,
-              "text": "Mass"
+              "text": {
+                "message": "drawing.paper.cell.mass"
+              }
             },
             "name": "mass",
             "rect_mm": [
@@ -429,7 +462,7 @@
           {
             "kind": {
               "text": {
-                "align": "left",
+                "align": "start",
                 "cap_mm": 3.5,
                 "content": [
                   {
@@ -451,8 +484,11 @@
               }
             },
             "label": {
+              "align": "start",
               "cap_mm": 2.5,
-              "text": "Legal owner"
+              "text": {
+                "message": "drawing.paper.cell.legal_owner"
+              }
             },
             "name": "legal_owner",
             "rect_mm": [
@@ -465,7 +501,7 @@
           {
             "kind": {
               "text": {
-                "align": "left",
+                "align": "start",
                 "cap_mm": 2.5,
                 "content": [],
                 "fit": {
@@ -476,8 +512,11 @@
               }
             },
             "label": {
+              "align": "start",
               "cap_mm": 2.5,
-              "text": "General tolerances"
+              "text": {
+                "message": "drawing.paper.cell.general_tolerances"
+              }
             },
             "name": "general_tolerances",
             "rect_mm": [
@@ -490,8 +529,11 @@
           {
             "kind": "projection_symbol",
             "label": {
+              "align": "start",
               "cap_mm": 2.5,
-              "text": "Projection"
+              "text": {
+                "message": "drawing.paper.cell.projection"
+              }
             },
             "name": "projection",
             "rect_mm": [
@@ -526,8 +568,11 @@
               }
             },
             "label": {
+              "align": "start",
               "cap_mm": 2.5,
-              "text": "Scale"
+              "text": {
+                "message": "drawing.paper.cell.scale"
+              }
             },
             "name": "scale",
             "rect_mm": [
@@ -540,7 +585,7 @@
           {
             "kind": {
               "text": {
-                "align": "left",
+                "align": "start",
                 "cap_mm": 3.5,
                 "content": [],
                 "fit": {
@@ -551,8 +596,11 @@
               }
             },
             "label": {
+              "align": "start",
               "cap_mm": 2.5,
-              "text": "Document type"
+              "text": {
+                "message": "drawing.paper.cell.document_type"
+              }
             },
             "name": "document_type",
             "rect_mm": [
@@ -565,7 +613,7 @@
           {
             "kind": {
               "text": {
-                "align": "left",
+                "align": "start",
                 "cap_mm": 3.5,
                 "content": [],
                 "fit": {
@@ -576,8 +624,11 @@
               }
             },
             "label": {
+              "align": "start",
               "cap_mm": 2.5,
-              "text": "Document status"
+              "text": {
+                "message": "drawing.paper.cell.document_status"
+              }
             },
             "name": "document_status",
             "rect_mm": [
@@ -612,8 +663,11 @@
               }
             },
             "label": {
+              "align": "start",
               "cap_mm": 2.5,
-              "text": "Lang."
+              "text": {
+                "message": "drawing.paper.cell.language"
+              }
             },
             "name": "language",
             "rect_mm": [
@@ -648,8 +702,11 @@
               }
             },
             "label": {
+              "align": "start",
               "cap_mm": 2.5,
-              "text": "Revision"
+              "text": {
+                "message": "drawing.paper.cell.revision"
+              }
             },
             "name": "revision",
             "rect_mm": [
@@ -684,8 +741,11 @@
               }
             },
             "label": {
+              "align": "start",
               "cap_mm": 2.5,
-              "text": "Dimensions in"
+              "text": {
+                "message": "drawing.paper.cell.units"
+              }
             },
             "name": "units",
             "rect_mm": [
@@ -698,7 +758,7 @@
           {
             "kind": {
               "text": {
-                "align": "left",
+                "align": "start",
                 "cap_mm": 3.5,
                 "content": [],
                 "fit": {
@@ -709,8 +769,11 @@
               }
             },
             "label": {
+              "align": "start",
               "cap_mm": 2.5,
-              "text": "Department"
+              "text": {
+                "message": "drawing.paper.cell.department"
+              }
             },
             "name": "department",
             "rect_mm": [
@@ -756,7 +819,7 @@
         },
         {
           "name": "material",
-          "text": "Default"
+          "text": ""
         },
         {
           "name": "finish",
@@ -764,7 +827,7 @@
         },
         {
           "name": "mass",
-          "text": "0.01 kg"
+          "text": ""
         },
         {
           "name": "legal_owner",
@@ -806,8 +869,12 @@
         }
       ],
       "title_block_overrides": {
-        "document_type": "Part drawing",
-        "general_tolerances": "Unless stated: linear \u00b10.2 mm, angles \u00b10.5\u00b0. Break sharp edges 0.2 mm.",
+        "document_type": {
+          "message": "drawing.paper.template.part_type"
+        },
+        "general_tolerances": {
+          "message": "drawing.paper.template.part_note"
+        },
         "identification_number": "wall-hook",
         "title": "Wall Hook"
       },
@@ -815,12 +882,12 @@
         {
           "balloons": [],
           "dimensions": [
-            "43yygyvvhvvbm",
-            "dy7j8nsjga79h",
-            "fgmm1gfq5c93c",
-            "fx27eqs50mhb6"
+            "0qwv1rpv3af7w",
+            "4wxv7r09hgf1a",
+            "7xhn6w0rzvanv",
+            "9dna0hpxj2xwd"
           ],
-          "id": "57z7dfx5a5wph",
+          "id": "d49gt59gk6gx0",
           "kind": "base",
           "label": "Front",
           "notes": []
@@ -828,33 +895,33 @@
         {
           "balloons": [],
           "dimensions": [],
-          "id": "1ehm0jx6vha0x",
+          "id": "33427mwcthw9m",
           "kind": "projected",
           "label": "Right of Front",
           "notes": [],
-          "parent": "57z7dfx5a5wph",
+          "parent": "d49gt59gk6gx0",
           "side": "right"
         },
         {
           "balloons": [],
           "dimensions": [],
-          "id": "2ng9aspwpyqta",
+          "id": "3t9y28dbhxkfy",
           "kind": "pictorial",
           "label": "Pictorial above right of Front",
           "notes": [],
-          "parent": "57z7dfx5a5wph",
+          "parent": "d49gt59gk6gx0",
           "side": "above_right"
         },
         {
           "balloons": [],
           "dimensions": [
-            "9993b8g3nfdz3"
+            "4mcbv73qv8nf4"
           ],
-          "id": "3xxnt1066aw4a",
+          "id": "eg8vhrq0zs3e8",
           "kind": "projected",
           "label": "Above Front",
           "notes": [],
-          "parent": "57z7dfx5a5wph",
+          "parent": "d49gt59gk6gx0",
           "side": "above"
         }
       ]
@@ -862,7 +929,7 @@
   ],
   "sources": [
     {
-      "id": "47x6qhe5fn3rz"
+      "id": "dkhzee6d416nn"
     }
   ],
   "symbols": [],
