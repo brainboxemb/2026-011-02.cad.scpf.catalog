@@ -1,5 +1,8 @@
 schema: 1
-branch: issue/536-adopt-075
-modules: all
-models: all
+branch: issue/544-076-old-rail
+modules: []
+models: [mounting-rail-m8, simple-mft-assembly]
 tasks: [test, build]
+qualification:
+  forge:
+    ref: fc0b2b43193d424b27a9b7fb1fdc0dba38b04cc2
