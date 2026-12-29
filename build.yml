@@ -1,5 +1,8 @@
 schema: 1
-branch: issue/536-adopt-075
+branch: issue/544-solidcraft-076-full
 modules: all
 models: all
 tasks: [test, build]
+qualification:
+  forge:
+    ref: fc0b2b43193d424b27a9b7fb1fdc0dba38b04cc2
