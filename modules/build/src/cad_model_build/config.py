@@ -409,7 +409,11 @@ def load_project(repo: Path) -> ProjectConfig:
     solidcraft_version = solidcraft.get("version")
     if (
         not isinstance(image, str)
-        or not image.startswith("ghcr.io/brainboxemb/cad-solidcraft:v")
+        or (
+            not image.startswith("ghcr.io/brainboxemb/cad-solidcraft:v")
+            # Evidence-only #544: one verified candidate, never merge.
+            and image != "ghcr.io/brainboxemb/cad-solidcraft@sha256:b00b3bc2d17ad9015a0755e71c8fd9a6f6bb0b4f40df167aed88b59273c83c5e"
+        )
     ):
         raise BuildConfigError(f"released SolidCraft runtime image required: {path}")
     if not isinstance(solidcraft_version, str) or not solidcraft_version:
