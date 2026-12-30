@@ -1,4 +1,4 @@
-# 2026-011-02.cad.scpf.catalog
+# catalog.cad.scpf
 
 **Status: maintenance only.**
 
@@ -9,7 +9,7 @@ verification evidence. Active model development takes place in the
 New SCPF models, feature changes and dependency upgrades require explicit
 owner direction.
 
-- [Stable catalog](https://brainboxemb.github.io/2026-011-02.cad.scpf.catalog/)
+- [Stable catalog](https://brainboxemb.github.io/catalog.cad.scpf/)
 - [SCPF library](https://github.com/brainboxemb/lib.py.cad.scpf)
 
 ## Repository architecture
