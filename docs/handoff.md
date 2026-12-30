@@ -16,7 +16,7 @@ Shared SolidCraft/CAD documentation conventions live in
 Copy the complete text block below into a new chat.
 
 ~~~text
-You are continuing work on brainboxemb/2026-011-02.cad.scpf.catalog.
+You are continuing work on brainboxemb/catalog.cad.scpf.
 
 Repository role:
 
