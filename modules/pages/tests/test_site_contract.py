@@ -264,10 +264,11 @@ class SiteContractTests(unittest.TestCase):
             encoding="utf-8"
         )
         self.assertIn(
-            "brainboxemb/2026-011-02.cad.scpf.catalog",
+            "brainboxemb/catalog.cad.scpf",
             config,
         )
-        self.assertIn("https://brainboxemb.github.io/2026-011-02.cad.scpf.catalog/", config)
+        self.assertIn("https://brainboxemb.github.io/catalog.cad.scpf/", config)
+        self.assertNotIn("2026-011-02.cad.scpf.catalog", config)
         self.assertNotIn("2026-011-02.cad.solidcraft", config)
 
     def test_catalog_card_images_are_lazy_and_async_decoded(self):
