@@ -5,7 +5,7 @@
 This repository is the maintained SCPF reference catalog for SolidCraft CAD
 models. It preserves the accepted model sources, generated CAD files and
 verification evidence. Active model development takes place in the
-[CBPF catalog](https://github.com/brainboxemb/2026-011-04.cad.cbpf.catalog).
+[CBPF catalog](https://github.com/brainboxemb/catalog.cad.cbpf).
 New SCPF models, feature changes and dependency upgrades require explicit
 owner direction.
 
