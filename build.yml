@@ -1,5 +1,5 @@
 schema: 1
-branch: docs/update-cbpf-catalog-link
+branch: issue/558-catalog-rename
 modules: [pages]
 models: []
 tasks: [test]
