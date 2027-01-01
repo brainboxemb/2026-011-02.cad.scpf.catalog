@@ -1,5 +1,5 @@
 schema: 1
-branch: issue/558-catalog-rename
-modules: [pages]
-models: []
-tasks: [test]
+branch: issue/runtime-0321-catalog-consumer
+modules: []
+models: all
+tasks: [build]
