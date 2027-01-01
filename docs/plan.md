@@ -4,6 +4,13 @@ This file contains unfinished work only.
 
 ## Now
 
+### #562 — released SCPF v0.30.9 / runtime v0.3.21
+
+Verify the complete active catalog against released SCPF v0.30.9 and
+SolidCraft 0.79.0. Preserve every model and verification criterion. The
+pre-release runtime probe passed all 43 variants; accept only the full
+released-dependency candidate.
+
 ### #250 — adopt Forge v0.26 / SolidCraft 0.50 configuration baseline
 
 Adopt released Forge v0.26.0 and immutable runtime v0.3.8 / SolidCraft 0.50.0.

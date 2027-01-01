@@ -18,10 +18,10 @@ generated:
 dependencies:
   forge:
     repository: brainboxemb/lib.py.cad.scpf
-    version: v0.30.8
+    version: v0.30.9
   solidcraft:
-    image: ghcr.io/brainboxemb/cad-solidcraft:v0.3.19
-    version: 0.77.0
+    image: ghcr.io/brainboxemb/cad-solidcraft:v0.3.21
+    version: 0.79.0
 
 roots:
   modules: modules
