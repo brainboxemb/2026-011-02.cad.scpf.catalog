@@ -3,3 +3,6 @@ branch: issue/runtime-0321-catalog-consumer
 modules: []
 models: all
 tasks: [build]
+qualification:
+  forge:
+    ref: 45f1afb35eda9a81091b1cf90b0abab119506f74
