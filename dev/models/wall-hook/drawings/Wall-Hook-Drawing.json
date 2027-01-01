@@ -4,10 +4,11 @@
   "font": "",
   "font_fallbacks": [],
   "font_note": null,
-  "id": "ckx46ny715k09",
+  "id": "06n9w1m8ypbek",
   "language": "en",
   "length_format": "decimal",
   "line_group": "0.5",
+  "line_weights": {},
   "name": "Wall Hook Drawing",
   "parts_lists": [],
   "placed_symbols": [],
@@ -49,7 +50,7 @@
         "designer": "brainboxemb",
         "hidden": true,
         "revision": "A",
-        "row": "18grrn1h6dptz"
+        "row": "byvqv0977hqpp"
       }
     ],
     "tags": []
@@ -58,7 +59,7 @@
     {
       "documents": {
         "component": 1,
-        "source": "0nh5ns2zabnxv"
+        "source": "0pznm2j7w83ce"
       },
       "dpi": 300.0,
       "excluded": {
@@ -70,9 +71,10 @@
         "datums": [],
         "frames": []
       },
-      "id": "5k7fsw9166n18",
+      "id": "73zq6xqjqv6mw",
       "images": [],
       "line_group": null,
+      "line_weights": {},
       "margins": {
         "bottom_mm": 10.0,
         "left_mm": 10.0,
@@ -81,7 +83,7 @@
       },
       "name": "Sheet 1",
       "notes": [
-        "dmhgb0h8mbbb6"
+        "affppx7d6tzxs"
       ],
       "orientation": "landscape",
       "revision_tags": [],
@@ -882,54 +884,55 @@
         {
           "balloons": [],
           "dimensions": [
-            "1bhdjwvmargxs",
-            "1wkhvxz25krqd",
-            "2v8gcw3j1g9dr",
-            "9a5c0hhvk031n"
+            "2c4dmeg3jftwt",
+            "9chbj6pk16h6y",
+            "9wyqsgzdxcc82",
+            "b7msr1ad9w04c"
           ],
-          "id": "fcmn6ehq41b43",
+          "id": "8z4gn1ayvrsj5",
           "kind": "base",
           "label": "Front",
           "notes": []
         },
         {
           "balloons": [],
-          "dimensions": [],
-          "id": "apkys6zvwagh0",
-          "kind": "pictorial",
-          "label": "Pictorial above right of Front",
-          "notes": [],
-          "parent": "fcmn6ehq41b43",
-          "side": "above_right"
-        },
-        {
-          "balloons": [],
           "dimensions": [
-            "6f75ywwn11rnc"
+            "fmc8ynkw6my8s"
           ],
-          "id": "dpawk9k6r0760",
+          "id": "9artjg8ky3wvq",
           "kind": "projected",
           "label": "Above Front",
           "notes": [],
-          "parent": "fcmn6ehq41b43",
+          "parent": "8z4gn1ayvrsj5",
           "side": "above"
         },
         {
           "balloons": [],
           "dimensions": [],
-          "id": "ejw1katacfdgd",
+          "id": "c6fzfztjxmgsv",
           "kind": "projected",
           "label": "Right of Front",
           "notes": [],
-          "parent": "fcmn6ehq41b43",
+          "parent": "8z4gn1ayvrsj5",
           "side": "right"
+        },
+        {
+          "balloons": [],
+          "dimensions": [],
+          "id": "f4dy717fjbb1t",
+          "kind": "pictorial",
+          "label": "Pictorial above right of Front",
+          "notes": [],
+          "parent": "8z4gn1ayvrsj5",
+          "side": "above_right"
         }
       ]
     }
   ],
+  "show_units": false,
   "sources": [
     {
-      "id": "0nh5ns2zabnxv"
+      "id": "0pznm2j7w83ce"
     }
   ],
   "symbols": [],
